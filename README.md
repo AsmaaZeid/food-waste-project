@@ -7,7 +7,7 @@
 |---|---|---|
 | A. Lead + integration | Asmaa | Proposal, repo, integration, comparison, report, slides |
 | B. Data + cleaning | _Mohammed_ | Phase 1 cleaning; Power BI model + DAX |
-| C. PostgreSQL | _EIAD_ | Phase 2; Power BI pages + map |
+| C. PostgreSQL | _Eiad_ | Phase 2; Power BI pages + map |
 | D. MongoDB | _Kevin_ | Phase 3; limitations + recommendations |
 
 ## Data sources
