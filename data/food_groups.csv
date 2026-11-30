@@ -1,0 +1,12 @@
+food_group,name,examples
+CER,Cereals,"wheat, rice, maize, bread, pasta"
+RTU,Roots and tubers,"potatoes, cassava, sweet potatoes"
+PUL,Pulses and nuts,"lentils, chickpeas, beans, nuts"
+FRU,Fruits,"apples, citrus, bananas, grapes"
+VEG,Vegetables,"tomatoes, onions, leafy greens"
+MEA,Meat,"beef, lamb, poultry, pork"
+DAI,Dairy and eggs,"milk, cheese, yogurt, eggs"
+FSH,Fish and seafood,"fish, shellfish"
+OIL,Oils and fats,"olive oil, vegetable oils, butter"
+SUG,Sugar and sweeteners,"sugar, sugar cane, honey"
+OTH,Other,"coffee, tea, cocoa, spices, mixed products"
