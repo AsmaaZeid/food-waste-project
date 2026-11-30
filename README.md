@@ -2,13 +2,20 @@
 
 **Guiding question:** Where in the food supply chain is food lost, and which losses cost the planet the most in CO₂, water and land?
 
+**Sub-questions:** 
+
+1. At which supply-chain stage is the most food lost, and does it differ by region?
+2. Which food groups have the highest loss percentages?
+3. When losses are converted to CO₂, water and land, which food groups and stages cost the planet the most?
+4. How do packaged products in each food group compare on environmental score?
+
 ## Team
 | Role | Member | Owns |
 |---|---|---|
 | A. Lead + integration | Asmaa | Proposal, repo, integration, comparison, report, slides |
-| B. Data + cleaning | _Mohammed_ | Phase 1 cleaning; Power BI model + DAX |
-| C. PostgreSQL | _Eiad_ | Phase 2; Power BI pages + map |
-| D. MongoDB | _Kevin_ | Phase 3; limitations + recommendations |
+| B. Data + cleaning | Mohammed | Phase 1 cleaning; Power BI model + DAX |
+| C. PostgreSQL | Eiad | Phase 2; Power BI pages + map |
+| D. MongoDB | Kevin | Phase 3; limitations + recommendations |
 
 ## Data sources
 1. FAO Food Loss and Waste Database — https://www.fao.org/platform-food-loss-waste/flw-data/en → PostgreSQL
