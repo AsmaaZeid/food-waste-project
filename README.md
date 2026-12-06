@@ -6,7 +6,7 @@
 
 1. At which supply-chain stage is the most food lost, and does it differ by region?
 2. Which food groups have the highest loss percentages?
-3. When losses are converted to CO₂, water and land, which food groups and stages cost the planet the most?
+3. When losses are converted to CO₂, water and land, which food groups and countries cost the planet the most?
 4. How do packaged products in each food group compare on environmental score?
 
 ## Team
