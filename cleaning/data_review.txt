@@ -1,0 +1,419 @@
+
+--- OWID food products
+         food_product  reference_year  ghg_kgco2e_per_kg  land_m2_per_kg  water_l_per_kg
+0              Apples            2010               0.43            0.63           180.1
+1             Bananas            2010               0.86            1.93           114.5
+2              Barley            2010               1.18            1.11            17.1
+3    Beef (beef herd)            2010              99.48          326.21          1451.2
+4   Beef (dairy herd)            2010              33.30           43.24          2714.3
+5          Beet Sugar            2010               1.81            1.83           217.7
+6    Berries & Grapes            2010               1.53            2.41           419.6
+7           Brassicas            2010               0.51            0.55           119.4
+8          Cane Sugar            2010               3.20            2.04           620.1
+9             Cassava            2010               1.32            1.81             0.0
+10             Cheese            2010              23.88           87.79          5605.2
+11       Citrus Fruit            2010               0.39            0.86            82.7
+12             Coffee            2010              28.53           21.62            25.9
+13     Dark Chocolate            2010              46.65           68.96           540.6
+14               Eggs            2010               4.67            6.27           577.7
+15      Fish (farmed)            2010              13.63            8.41          3691.3
+16         Groundnuts            2010               3.23            9.11          1852.3
+17      Lamb & Mutton            2010              39.72          369.81          1802.8
+18              Maize            2010               1.70            2.94           215.7
+19               Milk            2010               3.15            8.95           628.2
+20               Nuts            2010               0.43           12.96          4133.8
+21            Oatmeal            2010               2.48            7.60           482.4
+22     Onions & Leeks            2010               0.50            0.39            14.3
+23        Other Fruit            2010               1.05            0.89           153.5
+24       Other Pulses            2010               1.79           15.57           435.7
+25   Other Vegetables            2010               0.53            0.38           102.5
+26               Peas            2010               0.98            7.46           396.6
+27           Pig Meat            2010              12.31           17.36          1795.8
+28           Potatoes            2010               0.46            0.88            59.1
+29       Poultry Meat            2010               9.87           12.22           660.0
+30    Prawns (farmed)            2010              26.87            2.97          3515.4
+31               Rice            2010               4.45            2.80          2248.4
+32    Root Vegetables            2010               0.43            0.33            28.4
+33           Soy milk            2010               0.98            0.66            27.8
+34               Tofu            2010               3.16            3.52           148.6
+35           Tomatoes            2010               2.09            0.80           369.8
+36        Wheat & Rye            2010               1.57            3.85           647.5
+37               Wine            2010               1.79            1.78            78.9
+
+--- FAO commodities (196) with quantity coverage
+cpc_code                                                                    commodity  rows  explicit_kg_or_tonnes  unit_not_given
+    0112                                                                 Maize (corn)  6088                     39             298
+    0113                                                                         Rice  4876                     22             157
+    0118                                                                       Millet  3684                      0              27
+    0114                                                                      Sorghum  3531                      0              55
+    0111                                                                        Wheat  2376                      5             328
+   01193                                                                        Fonio   968                      0               0
+    0115                                                                       Barley   869                      0             254
+   01510                                                                     Potatoes   655                     73             342
+   01234                                                                     Tomatoes   482                     37              71
+   01316                                              Mangoes, guavas and mangosteens   301                     12              13
+   01330                                                                       Grapes   256                     37              68
+   01212                                                                     Cabbages   237                      0              19
+    0117                                                                         Oats   220                      0             166
+    0231                                                     Hen eggs in shell, fresh   208                      0             153
+   01312                                                                      Bananas   186                      6              27
+   01701                                                                   Beans, dry   184                     10              93
+   01213                                                    Cauliflowers and broccoli   167                      0              21
+   01341                                                                       Apples   164                      0              43
+    0116                                                                          Rye   156                      0             147
+   01251                                                          Carrots and turnips   144                      0              27
+01253.01                                                   Onions and shallots, green   140                      0              10
+   02211                                                           Raw milk of cattle   138                      0             101
+   01317                                                                      Papayas   132                      0              31
+   01318                                                                   Pineapples   128                     10              42
+    0141                                                                   Soya beans   127                     13              69
+01359.90                                                         Other fruits, n.e.c.   117                      0               9
+01520.01                                                               Cassava, fresh   113                      1              40
+   01232                                                       Cucumbers and gherkins   108                      0              33
+   01445                                                               Sunflower seed   100                      3              54
+   01706                                                                Cow peas, dry   100                      3               3
+21111.01                                             Meat of cattle, fresh or chilled    99                      4              63
+   01214                                                          Lettuce and chicory    99                      0              15
+01342.01                                                                        Pears    95                     18              35
+   01323                                                                      Oranges    93                      5              21
+01239.01                                                                         Okra    91                      0               0
+   01233                                                       Eggplants (aubergines)    87                      0               1
+   01530                                                               Sweet potatoes    87                      0              50
+   01311                                                                     Avocados    86                      6              26
+    0142                                                Groundnuts, excluding shelled    84                      1              31
+   01354                                                                 Strawberries    79                      0              22
+01241.90                                                           Other beans, green    78                      0              12
+   01221                                                                  Watermelons    77                      0              40
+   01540                                                                         Yams    73                     17              24
+   01652                 Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw    70                      0               1
+   01322                                                             Lemons and limes    69                      0              10
+   01191                                                                    Triticale    67                      0              67
+   01242                                                                  Peas, green    64                      0               8
+   01707                                                             Pigeon peas, dry    62                      0              25
+   01235                                                  Pumpkins, squash and gourds    62                      0               5
+   01343                                                                     Apricots    62                      0              31
+21113.01                                                Meat of pig, fresh or chilled    62                      0              62
+   01346                                                              Plums and sloes    59                      0              28
+   01345                                                       Peaches and nectarines    59                      0              28
+   01229                                                 Cantaloupes and other melons    58                      0              26
+   01231                 Chillies and peppers, green (Capsicum spp. and Pimenta spp.)    57                      0              21
+01199.02                                                                  Mixed grain    56                      0               4
+   01802                                                                   Sugar cane    56                      0              26
+   01319                                Other tropical and subtropical fruits, n.e.c.    56                      3               1
+01290.90                                               Other vegetables, fresh n.e.c.    52                      0              10
+   23520                                                                Refined sugar    51                      0              51
+   23110                                                       Wheat and meslin flour    50                      0              50
+   01324                                           Tangerines, mandarins, clementines    50                      0               2
+   01460                                                           Coconuts, in shell    50                      0              24
+   01651                                                     Pepper (Piper spp.), raw    46                      0               1
+   01252                                                                 Green garlic    45                      0              12
+   01703                                                              Chick peas, dry    43                      0               4
+   01313                                                         Plantains and others    43                      0              34
+01253.02                              Onions and shallots, dry (excluding dehydrated)    42                      0              42
+01344.02                                                                     Cherries    42                      0              22
+   01352                                                                   Kiwi fruit    41                      0               8
+   01270                                                       Mushrooms and truffles    41                      0               0
+   01211                                                                    Asparagus    38                      0               8
+   01442                                                                 Mustard seed    38                      0               0
+   01705                                                                    Peas, dry    38                      0              30
+   01329                                                   Other citrus fruit, n.e.c.    37                      0               2
+23161.02                                                                 Rice, milled    37                     12              17
+01355.01                                                                  Blueberries    37                      0               8
+   01443                                                       Rapeseed or colza seed    37                      0              32
+   01321                                                      Pomelos and grapefruits    36                      0               8
+01353.01                                                                  Raspberries    36                      0               6
+   21121                                           Meat of chickens, fresh or chilled    36                      1              23
+01355.02                                                                  Cranberries    35                      0               8
+01709.90                                                                  Pulses n.e.    35                      0              20
+   01801                                                                   Sugar beet    32                      0              26
+    0143                                                                   Cottonseed    30                      0               0
+01379.01                                                                   Areca nuts    30                      0               0
+   01215                                                                      Spinach    30                      0               0
+01199.90                                                           Other cereals n.e.    30                      0              24
+01290.01                                                           Green corn (maize)    29                      0               8
+   01216                                                                   Artichokes    28                      0               0
+   01446                                                               Safflower seed    28                      0               0
+   01372                                                        Cashew nuts, in shell    28                      0               0
+01520.02                                                                 Cassava, dry    27                      3               8
+   01654    Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw    27                      2               0
+   01699                            Other stimulant, spice and aromatic crops, n.e.c.    26                      0               0
+   01315                                                                         Figs    25                      0              12
+   01591                                                                       Yautia    25                      0              25
+   22290                                                        Dairy products n.e.c.    25                      0               0
+   01444                                                                  Sesame seed    24                      0              19
+   02291                                                            Raw milk of sheep    23                      0              23
+   01376                                                            Walnuts, in shell    22                      0              15
+   02122                                                                        Sheep    22                     11               0
+   01254                                        Leeks and other alliaceous vegetables    21                      0              16
+   02292                                                            Raw milk of goats    21                      0              21
+   21432                                                             Grapefruit juice    21                      0               0
+21397.01                                                             Canned mushrooms    20                      0               0
+   21434                                                                  Grape juice    20                      0               0
+   21433                                                              Pineapple juice    20                      0               0
+21431.01                                                                 Orange juice    20                      0               0
+   23162                                                                  Husked rice    20                      0              20
+21435.01                                                                  Apple juice    19                      0               0
+   01314                                                                        Dates    18                      0               0
+01491.01                                                               Oil palm fruit    17                      2              13
+01599.10      Edible roots and tubers with high starch or inulin content, n.e., fresh    16                      0              11
+   01371                                                            Almonds, in shell    15                      0               9
+   01441                                                                      Linseed    15                      0              15
+23220.05                                                           Starch of Potatoes    14                      0              14
+39120.04                                                                Bran of Maize    14                      0              14
+23120.03                                                               Flour of Maize    14                      0              14
+22251.01                                                   Cheese from Whole Cow Milk    14                      0              12
+   01374                                                          Hazelnuts, in shell    14                      0              14
+23511.02                                                  Cane sugar, non-centrifugal    13                      0              13
+   01450                                                                       Olives    13                      0              12
+01709.02                                                                       Lupins    13                      0              13
+   21115                                              Meat of sheep, fresh or chilled    13                      0               8
+   01702                                             Broad beans and horse beans, dry    12                      0              11
+   01192                                                                    Buckwheat    11                      0               9
+   02111                                                                       Cattle    11                      6               0
+   02123                                                                        Goats    11                      7               0
+   01194                                                                       Quinoa    11                      0              10
+   01492                                                                        Copra    10                      0              10
+23170.01                                                             Flour of cassava    10                      0               7
+   01704                                                                 Lentils, dry    10                      0               6
+   01448                                                                   Poppy seed     9                      0               9
+   23710                            Uncooked pasta, not stuffed or otherwise prepared     9                      0               8
+23140.08                                                          Cereal preparations     8                      0               0
+21319.01                                                           Sweet corn, frozen     8                      0               0
+   21421                                                          Groundnuts, shelled     8                      0               0
+01355.90                         Other berries and fruits of the genus Vaccinium n.e.     8                      0               8
+21631.01                                                    Sunflower-seed oil, crude     8                      0               4
+   21116                                               Meat of goat, fresh or chilled     8                      0               6
+   01610                                                                Coffee, green     8                      0               8
+   01640                                                                  Cocoa beans     7                      0               5
+   01550                                                                         Taro     7                      0               7
+01921.01                                                        Seed cotton, unginned     7                      0               7
+23161.03                                                                 Rice, Broken     6                      0               6
+01344.01                                                                Sour cherries     6                      0               6
+01351.01                                                                     Currants     6                      0               6
+02121.01                                                                       Camels     6                      0               0
+23161.01                                                        Rice, Milled (Husked)     6                      0               6
+   2351f                                    Raw cane or beet sugar (centrifugal only)     6                      0               6
+23120.09                                                           Flour of triticale     6                      0               0
+23993.03                                                                  Eggs, dried     6                      0               6
+01349.20                                                           Other stone fruits     5                      0               0
+21113.02                                Meat of pig boneless (pork), fresh or chilled     5                      0               5
+21511.02                                                             Pig, Butcher Fat     5                      0               5
+   21153                               Edible offal of pigs, fresh, chilled or frozen     5                      0               5
+   21151                             Edible offal of cattle, fresh, chilled or frozen     5                      0               5
+   01375                                                         Pistachios, in shell     5                      0               0
+01359.01                                                                   Persimmons     5                      0               0
+   21512                                                       Cattle fat, unrendered     5                      0               5
+22241.01                                                           Butter of Cow Milk     5                      0               5
+23120.07                                                           Flour of buckwheat     5                      0               0
+01599.20      Edible roots and tubers with high starch or inulin content, n.e.c., dry     5                      0               0
+23210.04                                                      Sugar and syrups n.e.c.     4                      0               0
+21499.01                                                                   Mango pulp     4                      0               0
+   01195                                                                  Canary seed     4                      0               4
+01342.02                                                                      Quinces     4                      0               4
+    2161                                                                Soya bean oil     4                      0               0
+21399.03                                            Sweet corn, prepared or preserved     3                      0               0
+23230.02                                                           Tapioca of cassava     3                      0               0
+   02920 Snails, fresh, chilled, frozen, dried, salted or in brine, except sea snails     3                      0               0
+39170.01                                                                  Food wastes     2                      0               0
+   01243                                           Broad beans and horse beans, green     2                      0               1
+   21124                                            Meat of turkeys, fresh or chilled     2                      0               0
+   02910                                                                Natural honey     2                      0               2
+   23911                                             Coffee, decaffeinated or roasted     2                      0               0
+   24320                                                 Malt, whether or not roasted     2                      0               0
+01990.01                                      Vegetable products, fresh or dry n.e.c.     2                      0               0
+23140.04                                                                   Pot barley     2                      0               0
+   21182                                         Bovine meat, salted, dried or smoked     2                      0               0
+21393.90                                                       Vegetables, dehydrated     2                      0               0
+01349.10                                                            Other pome fruits     1                      0               0
+01929.05                                                                   Sisal, raw     1                      0               0
+01919.08                                                           Swedes, for forage     1                      0               0
+   01708                                                           Bambara beans, dry     1                      0               0
+01930.01                                                        Peppermint, spearmint     1                      0               0
+01919.92                                                    Other legumes, for forage     1                      0               0
+   02151                                                                     Chickens     1                      0               0
+21439.02                                                               Juice of lemon     1                      0               0
+21439.04                                                 Juice of citrus fruit n.e.c.     1                      0               0
+   21412                                                                 Plums, dried     1                      0               0
+   21181                      Pig meat, cuts, salted, dried or smoked (bacon and ham)     1                      0               0
+  21116i                                  Meat of goat, fresh or chilled (indigenous)     1                      0               0
+   21411                                                                      Raisins     1                      0               0
+24212.02                                                                         Wine     1                      0               0
+
+--- loss_quantity_unit by method_data_collection
+loss_quantity_unit                                  (no quantity)   kg  other  tonnes  unparsed  unspecified
+method_data_collection                                                                                      
+Case Study                                                    463   31      1       9         2           22
+Census                                                          0    0      0       1         0            0
+Controlled Experiment                                         560   12      0      52         4            0
+Expert Opinion                                                111    0      2       0         2           12
+FAO's annual Agriculture Production Questionnaires              0    0      0       0         6         4203
+FLW Protocol                                                   41    0      0       0         0            0
+Literature Review                                            1611   19      2      26         9            9
+Modelled Estimates                                          19444    0     50       0         0            0
+National Accounts                                            1062    0      2       0         0           72
+No Data Collection Specified                                  212    0      1       1         0           25
+Survey                                                       2727  202    207      16        16           34
+
+--- loss_quantity_value by unit
+                     count   min       50%        max
+loss_quantity_unit                                   
+kg                   264.0  0.03    34.675   358384.0
+other                  0.0   NaN       NaN        NaN
+tonnes               105.0  0.00  2415.000  3191599.0
+unparsed               0.0   NaN       NaN        NaN
+unspecified         4377.0  0.00  7000.000  3824000.0
+
+--- OFF products whose categories_tags contain the word
+cheese            3753
+bread             3784
+coffee            3771
+dark-chocolate    3750
+chocolate         3772
+rice                 3
+
+--- OFF nutrient values outside 0-100 g per 100 g
+              code               nutrient  value_per_100g
+0    0071505014144                 sodium    1.700000e+02
+1    0071505014144                   salt    4.250000e+02
+2    8431876346527                  water    1.023354e+02
+3    7704269795778                  water    2.273387e+02
+4    9421018080920                   salt    1.737500e+03
+5    9421018080920                 sodium    6.950000e+02
+6    3350030099114       carbon-footprint    1.113055e+03
+7    0041303008812                    fat    6.000000e+02
+8    0041303008812          saturated-fat    4.000000e+02
+9    0041303008812               proteins    8.000000e+02
+10   6001114000379                   salt    3.110000e+02
+11   6001114000379                 sodium    1.244000e+02
+12   1234567890123  eicosapentaenoic-acid    1.175000e+02
+13   0811355002621        energy-from-fat    1.196429e+03
+14   8718452831623                  water    2.502205e+02
+15   0059749989596                    fat    1.111111e+02
+16   7896629680180                calcium    2.760000e+02
+17   0627735269238                   salt    9.000000e+02
+18   0627735269238                 sodium    3.600000e+02
+19   8011608008635                  water    1.195236e+02
+20   0041260365157                    fat    1.444444e+02
+21   0041260365157          carbohydrates    1.444444e+02
+22   8480017236661                  water    1.018687e+02
+23   7896625211395                  water    1.100336e+02
+24   0071010120026          carbohydrates    1.838125e+02
+25   7025110226068                  water    1.548301e+02
+26   9556231110267                   salt    3.840000e+02
+27   9556231110267                 sodium    1.536000e+02
+28   0876131003742                 sodium    1.533333e+03
+29   0876131003742                   salt    3.833333e+03
+30   3480347120604                  water    2.005803e+02
+31   8480017766892                  water    1.190347e+02
+32   0041250009993          carbohydrates    1.333333e+02
+33   8012678010733          beta-carotene   -2.172024e-06
+34   4800194153225        energy-from-fat    6.966667e+02
+35   3046920020442                maltose   -2.895221e-04
+36   3046920020442                  fiber   -1.244945e-02
+37   3046920020442             vitamin-b9   -1.103079e-07
+38   3046920020442             vitamin-b6   -4.843750e+00
+39   3046920020442       pantothenic-acid   -2.018842e-06
+40   3046920020442                lactose   -2.895221e-04
+41   3046920020442             vitamin-pp   -8.806985e-07
+42   3046920020442                 starch   -5.211397e-04
+43   3046920020442              vitamin-c   -5.414062e+00
+44   3046920020442                polyols   -7.238052e-04
+45   3046920020442                  water   -8.895174e-02
+46   3046920020442               fructose   -8.106617e-03
+47   3046920020442                glucose   -6.079963e-03
+48   7771711000841        energy-from-fat    1.067500e+03
+49   4000607758607              manganese   -1.399576e-05
+50   4000607758607                glucose   -3.750000e-04
+51   4000607758607                maltose   -3.750000e-04
+52   4000607758607                  fiber   -1.328036e-01
+53   4000607758607                 copper   -1.549437e-05
+54   4000607758607                 starch   -6.331500e-02
+55   4000607758607                   iron   -2.558397e-04
+56   4000607758607                polyols   -1.875000e-03
+57   4000607758607               fructose   -3.750000e-04
+58        00954112        energy-from-fat    1.167442e+03
+59   8801055061815                 sugars    2.837370e+02
+60   8801055061815          carbohydrates    4.671280e+02
+61   0037466083377                    fat    1.111111e+02
+62   0037466083377          carbohydrates    1.777778e+02
+63   0037466083377                 sugars    1.555556e+02
+64   0037014000917          carbohydrates    1.275510e+02
+65   0859686004174           added-sugars    1.144641e+02
+66   7898142850019          carbohydrates    1.520000e+02
+67   0742832166409               fructose   -1.446475e+00
+68   0742832166409             vitamin-b6   -4.422000e-06
+69   0742832166409                glucose   -9.857400e-01
+70   0742832166409                  water   -3.720299e+01
+71   0742832166409              vitamin-c   -2.045095e-02
+72   3760416840740          beta-carotene   -4.474200e-06
+73   3760416840740             vitamin-b6   -1.287000e-06
+74   3760416840740              vitamin-c   -1.595500e-03
+75   7771711000490        energy-from-fat    1.235000e+03
+76   5711953124891                  water    1.052961e+02
+77   7771711000988        energy-from-fat    1.150000e+02
+78   3760091729071          phylloquinone   -4.708960e-07
+79   3760091729071                  water   -4.790103e+00
+80   3760091729071          beta-carotene   -8.058620e-06
+81   3760091729071              vitamin-c   -1.592860e-03
+82   3760091729071                polyols   -1.595000e-02
+83   0099482526740                    fat    1.269531e+02
+84   6299200051248          carbohydrates    5.150000e+02
+85   3760278869439               fructose   -4.498195e-01
+86   3760278869439           butyric-acid   -1.618000e-03
+87   3760278869439       arachidonic-acid   -1.618000e-03
+88   3760278869439       pantothenic-acid   -9.402500e-05
+89   3760278869439                  water   -1.325571e+01
+90   3760278869439            capric-acid   -1.618000e-03
+91   3760278869439  eicosapentaenoic-acid   -1.618000e-03
+92   3760278869439               chloride   -3.236000e-03
+93   3760278869439            lauric-acid   -1.618000e-03
+94   3760278869439                polyols   -4.045000e-02
+95   3760278869439          beta-carotene   -1.572800e-05
+96   3760278869439          phylloquinone   -8.122360e-07
+97   3760278869439                glucose   -3.284800e-01
+98   3760278869439           caproic-acid   -1.618000e-03
+99   3760278869439                 iodine   -1.552570e-06
+100  3760278869439          caprylic-acid   -1.618000e-03
+101  3760278869439                lactose   -1.618000e-02
+102  3760278869439              vitamin-c   -3.025660e-03
+
+--- which nutrients
+nutrient
+water                    14
+carbohydrates             8
+salt                      6
+sodium                    6
+energy-from-fat           6
+fat                       5
+vitamin-c                 5
+fructose                  4
+polyols                   4
+beta-carotene             4
+glucose                   4
+vitamin-b6                3
+starch                    2
+lactose                   2
+sugars                    2
+phylloquinone             2
+fiber                     2
+pantothenic-acid          2
+maltose                   2
+eicosapentaenoic-acid     2
+saturated-fat             1
+carbon-footprint          1
+vitamin-pp                1
+vitamin-b9                1
+calcium                   1
+proteins                  1
+copper                    1
+manganese                 1
+iron                      1
+added-sugars              1
+butyric-acid              1
+arachidonic-acid          1
+capric-acid               1
+chloride                  1
+lauric-acid               1
+caproic-acid              1
+iodine                    1
+caprylic-acid             1

@@ -1,0 +1,4 @@
+metric,before,after
+rows,31465.0,31285.0
+mean loss_percentage,4.6832,4.6619
+median loss_percentage,2.65,2.65

@@ -1,0 +1,6 @@
+metric,before,after
+products,15000,14999
+distinct fields,111,110
+duplicate codes,1,0
+fields empty in every product,3,0
+ingredients stored as text,7903,0

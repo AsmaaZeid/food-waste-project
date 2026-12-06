@@ -1,0 +1,197 @@
+cpc_code,commodity,owid_food_product,match_type,note,fao_rows,rows_with_quantity_kg
+0111,Wheat,Wheat & Rye,group,Wheat grain; OWID item is Wheat & Rye,2376,323
+0112,Maize (corn),Maize,exact,Same food,6088,319
+0113,Rice,Rice,group,FAO 'Rice' is paddy rice; OWID Rice is the finished product,4876,172
+0114,Sorghum,,none,No OWID product for this food,3531,54
+0115,Barley,Barley,exact,Same food,869,248
+0116,Rye,Wheat & Rye,group,Rye grain; OWID item is Wheat & Rye,156,148
+0117,Oats,Oatmeal,group,Oat grain; OWID item is Oatmeal,220,160
+0118,Millet,,none,No OWID product for this food,3684,27
+01191,Triticale,,none,No OWID product for this food,67,67
+01192,Buckwheat,,none,No OWID product for this food,11,9
+01193,Fonio,,none,No OWID product for this food,968,0
+01194,Quinoa,,none,No OWID product for this food,11,10
+01195,Canary seed,,none,No OWID product for this food,4,4
+01199.02,Mixed grain,,none,No OWID product for this food,56,5
+01199.90,Other cereals n.e.,,none,No OWID product for this food,30,24
+01211,Asparagus,Other Vegetables,group,Member of OWID's broader category or a processed form,38,8
+01212,Cabbages,Brassicas,group,Member of OWID's broader category or a processed form,237,25
+01213,Cauliflowers and broccoli,Brassicas,group,Member of OWID's broader category or a processed form,167,36
+01214,Lettuce and chicory,Other Vegetables,group,Member of OWID's broader category or a processed form,99,15
+01215,Spinach,Other Vegetables,group,Member of OWID's broader category or a processed form,30,0
+01216,Artichokes,Other Vegetables,group,Member of OWID's broader category or a processed form,28,0
+01221,Watermelons,Other Fruit,group,Member of OWID's broader category or a processed form,77,44
+01229,Cantaloupes and other melons,Other Fruit,group,Member of OWID's broader category or a processed form,58,25
+01231,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",Other Vegetables,group,Member of OWID's broader category or a processed form,57,21
+01232,Cucumbers and gherkins,Other Vegetables,group,Member of OWID's broader category or a processed form,108,36
+01233,Eggplants (aubergines),Other Vegetables,group,Member of OWID's broader category or a processed form,87,5
+01234,Tomatoes,Tomatoes,exact,Same food,482,116
+01235,"Pumpkins, squash and gourds",Other Vegetables,group,Member of OWID's broader category or a processed form,62,4
+01239.01,Okra,Other Vegetables,group,Member of OWID's broader category or a processed form,91,6
+01241.90,"Other beans, green",Other Vegetables,group,Member of OWID's broader category or a processed form,78,27
+01242,"Peas, green",,none,No OWID product for this food,64,14
+01243,"Broad beans and horse beans, green",Other Vegetables,group,Member of OWID's broader category or a processed form,2,1
+01251,Carrots and turnips,Root Vegetables,group,Member of OWID's broader category or a processed form,144,30
+01252,Green garlic,,none,No OWID product for this food,45,11
+01253.01,"Onions and shallots, green",Onions & Leeks,group,Member of OWID's broader category or a processed form,140,3
+01253.02,"Onions and shallots, dry (excluding dehydrated)",Onions & Leeks,group,Member of OWID's broader category or a processed form,42,42
+01254,Leeks and other alliaceous vegetables,Onions & Leeks,group,Member of OWID's broader category or a processed form,21,16
+01270,Mushrooms and truffles,,none,No OWID product for this food,41,0
+01290.01,Green corn (maize),,none,No OWID product for this food,29,8
+01290.90,"Other vegetables, fresh n.e.c.",Other Vegetables,group,Member of OWID's broader category or a processed form,52,14
+01311,Avocados,Other Fruit,group,Member of OWID's broader category or a processed form,86,31
+01312,Bananas,Bananas,exact,Same food,186,32
+01313,Plantains and others,,none,"No match: OWID has bananas only, not plantains",43,34
+01314,Dates,Other Fruit,group,Member of OWID's broader category or a processed form,18,3
+01315,Figs,Other Fruit,group,Member of OWID's broader category or a processed form,25,12
+01316,"Mangoes, guavas and mangosteens",Other Fruit,group,Member of OWID's broader category or a processed form,301,24
+01317,Papayas,Other Fruit,group,Member of OWID's broader category or a processed form,132,30
+01318,Pineapples,Other Fruit,group,Member of OWID's broader category or a processed form,128,50
+01319,"Other tropical and subtropical fruits, n.e.c.",Other Fruit,group,Member of OWID's broader category or a processed form,56,4
+01321,Pomelos and grapefruits,Citrus Fruit,group,Member of OWID's broader category or a processed form,36,8
+01322,Lemons and limes,Citrus Fruit,group,Member of OWID's broader category or a processed form,69,8
+01323,Oranges,Citrus Fruit,group,Member of OWID's broader category or a processed form,93,27
+01324,"Tangerines, mandarins, clementines",Citrus Fruit,group,Member of OWID's broader category or a processed form,50,2
+01329,"Other citrus fruit, n.e.c.",Citrus Fruit,group,Member of OWID's broader category or a processed form,37,2
+01330,Grapes,Berries & Grapes,group,Member of OWID's broader category or a processed form,256,97
+01341,Apples,Apples,exact,Same food,164,43
+01342.01,Pears,Other Fruit,group,Member of OWID's broader category or a processed form,95,52
+01342.02,Quinces,Other Fruit,group,Member of OWID's broader category or a processed form,4,4
+01343,Apricots,Other Fruit,group,Member of OWID's broader category or a processed form,62,31
+01344.01,Sour cherries,Other Fruit,group,Member of OWID's broader category or a processed form,6,6
+01344.02,Cherries,Other Fruit,group,Member of OWID's broader category or a processed form,42,22
+01345,Peaches and nectarines,Other Fruit,group,Member of OWID's broader category or a processed form,59,27
+01346,Plums and sloes,Other Fruit,group,Member of OWID's broader category or a processed form,59,27
+01349.10,Other pome fruits,Other Fruit,group,Member of OWID's broader category or a processed form,1,0
+01349.20,Other stone fruits,Other Fruit,group,Member of OWID's broader category or a processed form,5,0
+01351.01,Currants,Berries & Grapes,group,Member of OWID's broader category or a processed form,6,6
+01352,Kiwi fruit,Other Fruit,group,Member of OWID's broader category or a processed form,41,8
+01353.01,Raspberries,Berries & Grapes,group,Member of OWID's broader category or a processed form,36,6
+01354,Strawberries,Berries & Grapes,group,Member of OWID's broader category or a processed form,79,22
+01355.01,Blueberries,Berries & Grapes,group,Member of OWID's broader category or a processed form,37,8
+01355.02,Cranberries,Berries & Grapes,group,Member of OWID's broader category or a processed form,35,8
+01355.90,Other berries and fruits of the genus Vaccinium n.e.,Berries & Grapes,group,Member of OWID's broader category or a processed form,8,8
+01359.01,Persimmons,Other Fruit,group,Member of OWID's broader category or a processed form,5,0
+01359.90,"Other fruits, n.e.c.",Other Fruit,group,Member of OWID's broader category or a processed form,117,14
+01371,"Almonds, in shell",Nuts,group,Member of OWID's broader category or a processed form,15,8
+01372,"Cashew nuts, in shell",Nuts,group,Member of OWID's broader category or a processed form,28,0
+01374,"Hazelnuts, in shell",Nuts,group,Member of OWID's broader category or a processed form,14,8
+01375,"Pistachios, in shell",Nuts,group,Member of OWID's broader category or a processed form,5,0
+01376,"Walnuts, in shell",Nuts,group,Member of OWID's broader category or a processed form,22,8
+01379.01,Areca nuts,,none,No OWID product for this food,30,0
+0141,Soya beans,,none,"No match: OWID has soy milk and tofu, not soybeans",127,81
+0142,"Groundnuts, excluding shelled",Groundnuts,group,Member of OWID's broader category or a processed form,84,32
+0143,Cottonseed,,none,No OWID product for this food,30,0
+01441,Linseed,,none,No OWID product for this food,15,15
+01442,Mustard seed,,none,No OWID product for this food,38,0
+01443,Rapeseed or colza seed,,none,No OWID product for this food,37,32
+01444,Sesame seed,,none,No OWID product for this food,24,19
+01445,Sunflower seed,,none,No OWID product for this food,100,57
+01446,Safflower seed,,none,No OWID product for this food,28,0
+01448,Poppy seed,,none,No OWID product for this food,9,9
+01450,Olives,,none,No OWID product for this food,13,12
+01460,"Coconuts, in shell",,none,No OWID product for this food,50,24
+01491.01,Oil palm fruit,,none,No OWID product for this food,17,15
+01492,Copra,,none,No OWID product for this food,10,10
+01510,Potatoes,Potatoes,exact,Same food,655,422
+01520.01,"Cassava, fresh",Cassava,exact,Same food,113,31
+01520.02,"Cassava, dry",,none,No match: dried cassava is not comparable to fresh cassava per kg,27,3
+01530,Sweet potatoes,,none,No match: tubers not clearly in OWID Root Vegetables,87,50
+01540,Yams,,none,No match: tubers not clearly in OWID Root Vegetables,73,41
+01550,Taro,,none,No match: tubers not clearly in OWID Root Vegetables,7,7
+01591,Yautia,,none,No match: tubers not clearly in OWID Root Vegetables,25,25
+01599.10,"Edible roots and tubers with high starch or inulin content, n.e., fresh",,none,No OWID product for this food,16,11
+01599.20,"Edible roots and tubers with high starch or inulin content, n.e.c., dry",,none,No OWID product for this food,5,0
+01610,"Coffee, green",Coffee,group,Green (unroasted) coffee; OWID Coffee is the finished product,8,8
+01640,Cocoa beans,,none,No OWID product for this food,7,5
+01651,"Pepper (Piper spp.), raw",,none,No OWID product for this food,46,0
+01652,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",,none,No OWID product for this food,70,11
+01654,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",,none,No OWID product for this food,27,2
+01699,"Other stimulant, spice and aromatic crops, n.e.c.",,none,No OWID product for this food,26,0
+01701,"Beans, dry",Other Pulses,group,Member of OWID's broader category or a processed form,184,98
+01702,"Broad beans and horse beans, dry",Other Pulses,group,Member of OWID's broader category or a processed form,12,11
+01703,"Chick peas, dry",Other Pulses,group,Member of OWID's broader category or a processed form,43,4
+01704,"Lentils, dry",Other Pulses,group,Member of OWID's broader category or a processed form,10,6
+01705,"Peas, dry",Peas,group,Member of OWID's broader category or a processed form,38,30
+01706,"Cow peas, dry",Other Pulses,group,Member of OWID's broader category or a processed form,100,6
+01707,"Pigeon peas, dry",Other Pulses,group,Member of OWID's broader category or a processed form,62,25
+01708,"Bambara beans, dry",Other Pulses,group,Member of OWID's broader category or a processed form,1,0
+01709.02,Lupins,Other Pulses,group,Member of OWID's broader category or a processed form,13,13
+01709.90,Pulses n.e.,Other Pulses,group,Member of OWID's broader category or a processed form,35,20
+01801,Sugar beet,,none,No match: sugar beet crop and refined sugar are not comparable per kg,32,26
+01802,Sugar cane,,none,No match: sugar cane crop and refined sugar are not comparable per kg,56,26
+01919.08,"Swedes, for forage",,none,No OWID product for this food,1,0
+01919.92,"Other legumes, for forage",,none,No OWID product for this food,1,0
+01921.01,"Seed cotton, unginned",,none,No OWID product for this food,7,7
+01929.05,"Sisal, raw",,none,No OWID product for this food,1,0
+01930.01,"Peppermint, spearmint",,none,No OWID product for this food,1,0
+01990.01,"Vegetable products, fresh or dry n.e.c.",,none,No OWID product for this food,2,0
+02111,Cattle,,none,No OWID product for this food,11,6
+02121.01,Camels,,none,No OWID product for this food,6,5
+02122,Sheep,,none,No OWID product for this food,22,16
+02123,Goats,,none,No OWID product for this food,11,7
+02151,Chickens,,none,No OWID product for this food,1,0
+02211,Raw milk of cattle,Milk,exact,Same food,138,100
+02291,Raw milk of sheep,,none,No OWID product for this food,23,23
+02292,Raw milk of goats,,none,No OWID product for this food,21,21
+0231,"Hen eggs in shell, fresh",Eggs,exact,Same food,208,152
+02910,Natural honey,,none,No OWID product for this food,2,2
+02920,"Snails, fresh, chilled, frozen, dried, salted or in brine, except sea snails",,none,No OWID product for this food,3,0
+21111.01,"Meat of cattle, fresh or chilled",,none,"No match: OWID splits beef into beef herd and dairy herd, FAO does not",99,66
+21113.01,"Meat of pig, fresh or chilled",Pig Meat,exact,Same food,62,61
+21113.02,"Meat of pig boneless (pork), fresh or chilled",Pig Meat,group,Member of OWID's broader category or a processed form,5,5
+21115,"Meat of sheep, fresh or chilled",Lamb & Mutton,exact,Same food,13,8
+21116,"Meat of goat, fresh or chilled",,none,No OWID product for this food,8,0
+21116i,"Meat of goat, fresh or chilled (indigenous)",,none,No OWID product for this food,1,0
+21121,"Meat of chickens, fresh or chilled",Poultry Meat,group,Member of OWID's broader category or a processed form,36,24
+21124,"Meat of turkeys, fresh or chilled",Poultry Meat,group,Member of OWID's broader category or a processed form,2,0
+21151,"Edible offal of cattle, fresh, chilled or frozen",,none,No OWID product for this food,5,5
+21153,"Edible offal of pigs, fresh, chilled or frozen",,none,No OWID product for this food,5,5
+21181,"Pig meat, cuts, salted, dried or smoked (bacon and ham)",,none,No OWID product for this food,1,0
+21182,"Bovine meat, salted, dried or smoked",,none,No OWID product for this food,2,0
+21319.01,"Sweet corn, frozen",,none,No OWID product for this food,8,0
+21393.90,"Vegetables, dehydrated",,none,No OWID product for this food,2,0
+21397.01,Canned mushrooms,,none,No OWID product for this food,20,0
+21399.03,"Sweet corn, prepared or preserved",,none,No OWID product for this food,3,0
+21411,Raisins,,none,No OWID product for this food,1,0
+21412,"Plums, dried",,none,No OWID product for this food,1,0
+21421,"Groundnuts, shelled",Groundnuts,exact,Same food,8,0
+21431.01,Orange juice,,none,No OWID product for this food,20,0
+21432,Grapefruit juice,,none,No OWID product for this food,21,0
+21433,Pineapple juice,,none,No OWID product for this food,20,0
+21434,Grape juice,,none,No OWID product for this food,20,0
+21435.01,Apple juice,,none,No OWID product for this food,19,0
+21439.02,Juice of lemon,,none,No OWID product for this food,1,0
+21439.04,Juice of citrus fruit n.e.c.,,none,No OWID product for this food,1,0
+21499.01,Mango pulp,,none,No OWID product for this food,4,0
+21511.02,"Pig, Butcher Fat",,none,No OWID product for this food,5,5
+21512,"Cattle fat, unrendered",,none,No OWID product for this food,5,5
+2161,Soya bean oil,,none,No OWID product for this food,4,0
+21631.01,"Sunflower-seed oil, crude",,none,No OWID product for this food,8,4
+22241.01,Butter of Cow Milk,,none,No OWID product for this food,5,5
+22251.01,Cheese from Whole Cow Milk,Cheese,exact,Same food,14,12
+22290,Dairy products n.e.c.,,none,No OWID product for this food,25,0
+23110,Wheat and meslin flour,Wheat & Rye,group,Wheat flour; OWID item is Wheat & Rye,50,50
+23120.03,Flour of Maize,Maize,group,"Maize flour, processed form of maize",14,14
+23120.07,Flour of buckwheat,,none,No OWID product for this food,5,4
+23120.09,Flour of triticale,,none,No OWID product for this food,6,0
+23140.04,Pot barley,Barley,group,Member of OWID's broader category or a processed form,2,0
+23140.08,Cereal preparations,,none,No OWID product for this food,8,0
+23161.01,"Rice, Milled (Husked)",Rice,group,Milled (husked) rice,6,6
+23161.02,"Rice, milled",Rice,exact,Same food,37,29
+23161.03,"Rice, Broken",Rice,group,Broken rice,6,6
+23162,Husked rice,Rice,group,"Husked rice, not fully milled",20,20
+23170.01,Flour of cassava,,none,No OWID product for this food,10,0
+23210.04,Sugar and syrups n.e.c.,,none,No OWID product for this food,4,0
+23220.05,Starch of Potatoes,,none,No OWID product for this food,14,14
+23230.02,Tapioca of cassava,,none,No OWID product for this food,3,0
+23511.02,"Cane sugar, non-centrifugal",Cane Sugar,group,Member of OWID's broader category or a processed form,13,13
+2351f,Raw cane or beet sugar (centrifugal only),,none,No match: cane or beet origin not stated,6,6
+23520,Refined sugar,,none,No match: cane or beet origin not stated,51,51
+23710,"Uncooked pasta, not stuffed or otherwise prepared",,none,No OWID product for this food,9,8
+23911,"Coffee, decaffeinated or roasted",Coffee,exact,Same food,2,0
+23993.03,"Eggs, dried",,none,No OWID product for this food,6,0
+24212.02,Wine,Wine,exact,Same food,1,0
+24320,"Malt, whether or not roasted",,none,No OWID product for this food,2,0
+39120.04,Bran of Maize,,none,No OWID product for this food,14,14
+39170.01,Food wastes,,none,No OWID product for this food,2,0
