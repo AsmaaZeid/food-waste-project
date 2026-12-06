@@ -1,10 +1,3 @@
-"""
-Member B - final validation and expected Power BI values.
-Run from the project root after cleaning_script.py and cleaning_script_part2.py:
-    python cleaning/final_validation.py
-Prints (1) the handoff file manifest, (2) pass/fail checks, (3) the numbers the DAX measures must reproduce,
-(4) where the environmental estimate depends on unconfirmed assumptions.
-"""
 import json
 from pathlib import Path
 

@@ -1,12 +1,3 @@
-"""
-Member B - cleaning script, part 3: flags that keep quantity totals honest.
-Run after part 1 and part 2, from the project root:
-    python cleaning/cleaning_script.py
-    python cleaning/cleaning_script_part2.py
-    python cleaning/cleaning_script_part3.py
-Adds is_aggregate, quantity_class, overlap_flag, in_total_scope to fao_flw_clean.csv/.json.
-No rows are removed.
-"""
 import re
 from pathlib import Path
 
@@ -25,8 +16,6 @@ def check(name, ok):
     checks.append(bool(ok))
     print(("PASS  " if ok else "FAIL  ") + name)
 
-
-# UN M49 codes that are regions or groups of countries, not countries
 M49_AGGREGATES = {
     1, 2, 5, 9, 11, 13, 14, 15, 17, 18, 19, 21, 29, 30, 34, 35, 39, 53, 54, 57, 61,
     142, 143, 145, 150, 151, 154, 155, 199, 202, 419, 432, 722,

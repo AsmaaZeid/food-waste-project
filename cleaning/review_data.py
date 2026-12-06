@@ -1,6 +1,3 @@
-"""Scratch script (not a deliverable): facts needed to build the category mapping.
-Run from the project root: python cleaning/step12_review.py
-Reads data/clean/*, writes cleaning/step12_review.txt"""
 import json
 from pathlib import Path
 import pandas as pd

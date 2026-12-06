@@ -1,10 +1,3 @@
-"""
-Member B - cleaning script (FAO, OWID, Open Food Facts).
-Run from the project root:  python cleaning/cleaning_script.py
-Reads  data/raw/*  (never modified)
-Writes data/clean/*, cleaning/cleaning_log.csv, cleaning/before_after/*.csv
-All row counts in the log are computed here, not typed by hand.
-"""
 import json
 import re
 from datetime import datetime, timezone
@@ -56,9 +49,7 @@ def unify_case(s):
     return key.map(best).astype("string")
 
 
-# =====================================================================
 # 1. FAO
-# =====================================================================
 print("\n=== FAO ===")
 fao = pd.read_csv(RAW / "fao_flw_raw.csv", low_memory=False, dtype={"cpc_code": str})
 fao_raw = fao.copy()
@@ -76,7 +67,7 @@ save_ba("fao_duplicates_before_after.csv", pd.DataFrame({
     "before": [n_raw, round(fao_raw["loss_percentage"].mean(), 4), fao_raw["loss_percentage"].median()],
     "after": [len(fao), round(fao["loss_percentage"].mean(), 4), fao["loss_percentage"].median()]}))
 
-# 1.2 whitespace / empty strings in text columns
+# 1.2 empty strings in text columns
 text_cols = fao.select_dtypes(include=["object", "string"]).columns.tolist()
 ws_rows = pd.Series(False, index=fao.index)
 for c in text_cols:
@@ -261,9 +252,7 @@ fao_clean.to_csv(CLEAN / "fao_flw_clean.csv", index=False, encoding="utf-8")
 fao_clean.to_json(CLEAN / "fao_flw_clean.json", orient="records", force_ascii=False, indent=1)
 print("FAO rows:", n_raw, "->", len(fao_clean))
 
-# =====================================================================
 # 2. OWID
-# =====================================================================
 print("\n=== OWID ===")
 
 
@@ -296,9 +285,7 @@ save_ba("owid_before_after.csv", pd.DataFrame({
     "after": [1, len(owid), owid.shape[1], owid["food_product"].nunique()]}))
 print("OWID rows:", len(owid))
 
-# =====================================================================
 # 3. Open Food Facts (list of dicts, nested fields untouched)
-# =====================================================================
 print("\n=== OFF ===")
 with open(RAW / "off_products_raw.jsonl", encoding="utf-8") as f:
     off_raw = [json.loads(line) for line in f]
@@ -388,9 +375,7 @@ save_ba("off_before_after.csv", pd.DataFrame({
               sum(isinstance(d.get("ingredients"), str) for d in off)]}))
 print("OFF products:", n_off, "->", len(off))
 
-# =====================================================================
 # 4. Cleaning log + validation
-# =====================================================================
 pd.DataFrame(log).to_csv("cleaning/cleaning_log.csv", index=False, encoding="utf-8")
 
 print("\n=== VALIDATION ===")

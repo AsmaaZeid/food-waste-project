@@ -13,7 +13,7 @@ def show(title, obj):
     out.append(f"\n--- {title}")
     out.append(obj.to_string() if hasattr(obj, "to_string") else str(obj))
 
-# ---------------- FAO ----------------
+# FAO
 out.append("===== FAO =====")
 fao = pd.read_csv(RAW / "fao_flw_raw.csv", low_memory=False)
 
@@ -72,7 +72,7 @@ for c in fao.select_dtypes(include="object").columns:
     ws[c] = int((s.notna() & (s != squeezed)).fillna(False).sum())
 show("cells with extra/trailing whitespace per text column", pd.Series(ws))
 
-# ---------------- OWID ----------------
+# OWID 
 out.append("\n===== OWID =====")
 files = {"ghg": "owid_ghg_per_kg_raw.csv", "land": "owid_land_use_per_kg_raw.csv", "water": "owid_water_withdrawals_per_kg_raw.csv"}
 owid = {k: pd.read_csv(RAW / v) for k, v in files.items()}
@@ -84,7 +84,7 @@ for k, df in owid.items():
 sets = {k: set(df["Entity"]) for k, df in owid.items()}
 show("entities not present in all three files", sorted(set.union(*sets.values()) - set.intersection(*sets.values())))
 
-# ---------------- OFF ----------------
+# OFF 
 out.append("\n===== OFF =====")
 with open(RAW / "off_products_raw.jsonl", encoding="utf-8") as f:
     off = pd.DataFrame([json.loads(line) for line in f])
