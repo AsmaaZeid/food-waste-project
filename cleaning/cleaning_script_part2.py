@@ -1,11 +1,3 @@
-"""
-Member B - cleaning script, part 2: quantity conversion, category mapping, nutrient fixes, validation.
-Always run part 1 first (it regenerates the inputs), then this file, from the project root:
-    python cleaning/cleaning_script.py
-    python cleaning/cleaning_script_part2.py
-Reads  data/clean/* from part 1.  Rewrites fao_flw_clean.* and off_products_clean.jsonl,
-writes the two category-key tables, appends "[Part 2]" rows to cleaning/cleaning_log.csv.
-"""
 import json
 import re
 from pathlib import Path
@@ -82,10 +74,9 @@ NOTES = {
     "01520.02": "No match: dried cassava is not comparable to fresh cassava per kg",
     "01313": "No match: OWID has bananas only, not plantains",
 }
-# ---- end mapping tables ----
+# end mapping tables
 
 OFF_CATEGORIES = [
-    # (category_key, OFF categories_tags value, OWID food product or None, match_type, note)
     ("cheese", "en:cheeses", "Cheese", "exact", "Same food"),
     ("bread", "en:breads", None, "none",
      "No bread item in OWID; 'Wheat & Rye' not used because it is unconfirmed whether it means bread or grain"),
@@ -93,9 +84,7 @@ OFF_CATEGORIES = [
     ("dark_chocolate", "en:dark-chocolates", "Dark Chocolate", "exact", "Same food"),
 ]
 
-# =====================================================================
 # 1. FAO: quantity in kg
-# =====================================================================
 print("\n=== FAO quantity conversion ===")
 fao = pd.read_csv(CLEAN / "fao_flw_clean.csv", low_memory=False, dtype={"cpc_code": str})
 fao = fao.drop(columns=["loss_quantity_kg", "loss_quantity_basis"], errors="ignore")
@@ -162,9 +151,7 @@ ba.loc[len(ba)] = ["(after part 2) rows with loss_quantity_kg", int(fao["loss_qu
 ba.to_csv(BA / "fao_quantity_kg_before_after.csv", index=False)
 print(basis.to_string())
 
-# =====================================================================
 # 2. FAO commodity -> OWID map
-# =====================================================================
 print("\n=== Category maps ===")
 owid = pd.read_csv(CLEAN / "owid_footprints_clean.csv")
 codes = set(fao["cpc_code"])
@@ -200,9 +187,7 @@ cov = (fao.merge(cmap[["cpc_code", "match_type"]], on="cpc_code")
        .groupby(["match_type", "loss_quantity_basis"], dropna=False).size().rename("rows").reset_index())
 cov.to_csv(BA / "fao_quantity_mapping_coverage.csv", index=False)
 
-# =====================================================================
 # 3. OFF: nutrient fix + category keys
-# =====================================================================
 with open(CLEAN / "off_products_clean.jsonl", encoding="utf-8") as f:
     off = [json.loads(line) for line in f]
 SKIP = ("energy", "footprint")
@@ -255,9 +240,7 @@ add_log("OFF", "Products carry no shared category label to link them to the FAO/
         "Lets MongoDB group products by the same food categories used in the FAO-OWID map. "
         "Bread has no OWID match and is left 'none'.")
 
-# =====================================================================
 # 4. Write, log, validate
-# =====================================================================
 fao.to_csv(CLEAN / "fao_flw_clean.csv", index=False, encoding="utf-8")
 fao.to_json(CLEAN / "fao_flw_clean.json", orient="records", force_ascii=False, indent=1)
 with open(CLEAN / "off_products_clean.jsonl", "w", encoding="utf-8") as f:

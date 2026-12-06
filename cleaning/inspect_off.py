@@ -1,4 +1,3 @@
-
 import pyarrow.parquet as pq
 
 file = pq.ParquetFile("data/raw/food.parquet")
