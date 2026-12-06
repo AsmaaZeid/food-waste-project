@@ -1,0 +1,398 @@
+===== FAO =====
+
+--- exact duplicate rows (extra copies)
+180
+
+--- sample of duplicated rows
+          country commodity  year food_supply_stage  loss_percentage                                                                                                                                                                                                              reference
+16249  Bangladesh      Rice  2010        Processing              1.3           Mst. Esmat Ara Begum; Mohammad Ismail Hossain; Dr. Evaggelos Papanagiotou, (2012), Economic Analysis Of Post-harvest Losses In Food Grains For Strengthening Food Security In Northern Regions Of Bangladesh
+16252  Bangladesh      Rice  2010        Processing              1.3           Mst. Esmat Ara Begum; Mohammad Ismail Hossain; Dr. Evaggelos Papanagiotou, (2012), Economic Analysis Of Post-harvest Losses In Food Grains For Strengthening Food Security In Northern Regions Of Bangladesh
+16120  Bangladesh   Bananas  2010              Farm              7.7  Md Kamrul Hassan; Bishan Lal Das Chowdhury; Nasrin Akhter, (2010), Post Harvest Loss Assessment: A Study To Formulate Policy For Loss Reduction Of Fruits And Vegetables And Socioeconomic Uplift Of The Stakeholders
+16121  Bangladesh   Bananas  2010            Trader              5.1  Md Kamrul Hassan; Bishan Lal Das Chowdhury; Nasrin Akhter, (2010), Post Harvest Loss Assessment: A Study To Formulate Policy For Loss Reduction Of Fruits And Vegetables And Socioeconomic Uplift Of The Stakeholders
+16122  Bangladesh   Bananas  2010            Trader              5.1  Md Kamrul Hassan; Bishan Lal Das Chowdhury; Nasrin Akhter, (2010), Post Harvest Loss Assessment: A Study To Formulate Policy For Loss Reduction Of Fruits And Vegetables And Socioeconomic Uplift Of The Stakeholders
+16123  Bangladesh   Bananas  2010            Retail              3.2  Md Kamrul Hassan; Bishan Lal Das Chowdhury; Nasrin Akhter, (2010), Post Harvest Loss Assessment: A Study To Formulate Policy For Loss Reduction Of Fruits And Vegetables And Socioeconomic Uplift Of The Stakeholders
+
+--- groups with same key but different loss_percentage
+400
+
+--- m49_code with more than one country name
+m49_code
+158                                [China,Taiwan, Taiwan, Province of China]
+826    [United Kingdom, United Kingdom of Great Britain and Northern Irel...
+
+--- country names with more than one m49_code
+Series([], )
+
+--- cpc_code with more than one commodity name
+cpc_code
+01199.90                                     [Cereals n.e.c., Other cereals n.e.]
+01231       [Chillies and peppers, green (<i>Capsicum</i> spp. and <i>Pimenta<...
+01290.90           [Other vegetables, fresh n.e., Other vegetables, fresh n.e.c.]
+01313                       [Plantains and cooking bananas, Plantains and others]
+01316             [Mangoes, guavas and mangosteens, Mangoes, guavas, mangosteens]
+01319       [Other tropical and subtropical fruits, n.e., Other tropical and s...
+01329                      [Other citrus fruit, n.e., Other citrus fruit, n.e.c.]
+01353.01                                              [Raspberries, Raspeberries]
+01355.02       [Cranberries, Cranberries and other fruits of the genus Vaccinium]
+01359.90                               [Other fruits, n.e., Other fruits, n.e.c.]
+01443                                [Rape or colza seed, Rapeseed or colza seed]
+01599.10    [Edible roots and tubers with high starch or inulin content, n.e.,...
+01709.90                                       [Other pulses n.e.c., Pulses n.e.]
+21111.01    [Meat of cattle with the bone, fresh or chilled, Meat of cattle, f...
+21113.01    [Meat of pig with the bone, fresh or chilled, Meat of pig, fresh o...
+22251.01                 [Cheese from Whole Cow Milk, Cheese from whole cow milk]
+23161.02                                             [Rice, Milled, Rice, milled]
+
+--- commodity names with more than one cpc_code
+Series([], )
+
+--- commodity row counts (top 40)
+commodity
+Maize (corn)                       6090
+Rice                               4880
+Millet                             3686
+Sorghum                            3531
+Wheat                              2379
+Fonio                               968
+Barley                              869
+Potatoes                            656
+Tomatoes                            482
+Mangoes, guavas and mangosteens     290
+Cabbages                            277
+Grapes                              256
+Oats                                220
+Hen eggs in shell, fresh            208
+Bananas                             193
+Cauliflowers and broccoli           188
+Beans, dry                          184
+Apples                              165
+Rye                                 156
+Carrots and turnips                 144
+Onions and shallots, green          141
+Raw milk of cattle                  138
+Papayas                             132
+Pineapples                          132
+Soya beans                          127
+Lettuce and chicory                 119
+Cassava, fresh                      115
+Other fruits, n.e.c.                109
+Cucumbers and gherkins              108
+Cow peas, dry                       100
+Sunflower seed                      100
+Oranges                              97
+Pears                                95
+Okra                                 91
+Avocados                             87
+Eggplants (aubergines)               87
+Sweet potatoes                       87
+Groundnuts, excluding shelled        86
+Pumpkins, squash and gourds          82
+Strawberries                         79
+
+--- food_supply_stage (all labels)
+food_supply_stage
+Farm                  10103
+Whole supply chain     6147
+Harvest                4160
+NaN                    3391
+Storage                3216
+Transport              2091
+Retail                  754
+Processing              441
+Wholesale               325
+Households              248
+Post-harvest            168
+Trader                  107
+Market                  101
+Export                   50
+Packing                  48
+Distribution             39
+Pre-harvest              24
+Food Services            23
+Collector                16
+Grading                  12
+Stacking                  1
+
+--- activity (top 40)
+activity
+Storage                                                                                                        6072
+Transportation                                                                                                 5290
+Drying, Harvesting                                                                                             3500
+Shelling, Threshing                                                                                            3346
+Winnowing                                                                                                      1356
+Drying                                                                                                          967
+Retailing                                                                                                       581
+Harvesting                                                                                                      504
+Processing                                                                                                      303
+Wholesale                                                                                                       205
+Farm                                                                                                            184
+Grading, Sorting                                                                                                167
+Cleaning, Collection, Distribution, Drying, Field, Harvesting, Shelling, Storage, Threshing, Transportation     138
+Packaging                                                                                                       130
+Threshing                                                                                                       125
+Consumption                                                                                                     125
+Collection                                                                                                      100
+Consumption, Retailing                                                                                           96
+Marketing                                                                                                        59
+Distribution                                                                                                     55
+Cleaning, Winnowing                                                                                              44
+Packaging, Processing                                                                                            30
+Sorting                                                                                                          28
+Farm, Threshing                                                                                                  26
+Handling, Storage                                                                                                23
+Grading                                                                                                          23
+Farm, Handling, Storage                                                                                          19
+Grading, Packaging                                                                                               19
+Sorting, Storage                                                                                                 18
+Loading                                                                                                          18
+Handling, Transportation                                                                                         17
+Milling                                                                                                          17
+Exporting                                                                                                        16
+Handling                                                                                                         15
+Farm, Shelling, Threshing                                                                                        15
+Parboiling                                                                                                       14
+Shelling                                                                                                         14
+Marketing, Storage                                                                                               14
+Handling, Storage, Transportation                                                                                14
+Harvesting, Threshing                                                                                            13
+
+--- activity where stage is missing (top 15)
+activity
+Shelling, Threshing    3342
+NaN                      46
+Grading, Sorting          3
+
+--- loss_percentage_original non-numeric count
+9440
+
+--- sample non-numeric loss_percentage_original
+   loss_percentage_original  loss_percentage
+0                        1%              1.0
+1                      0.5%              0.5
+2                        2%              2.0
+3                        2%              2.0
+4                      0.1%              0.1
+5                        2%              2.0
+6                      2.5%              2.5
+7                      0.5%              0.5
+8                       12%             12.0
+9                        2%              2.0
+10                       2%              2.0
+11                       1%              1.0
+12                       2%              2.0
+13                       2%              2.0
+14                       2%              2.0
+
+--- rows where numeric original != loss_percentage
+0
+
+--- sample of those rows
+Empty DataFrame
+Columns: [loss_percentage_original, loss_percentage]
+Index: []
+
+--- loss_quantity non-null count
+5050
+
+--- loss_quantity non-numeric count
+691
+
+--- loss_quantity random sample of raw values
+20070             80000
+25231              1000
+9054                 98
+14940            262000
+8933                 18
+8786                157
+27148              3000
+6205               8900
+19757            537675
+19336              1539
+16236    0.80kg/quintal
+26807              1100
+9978      1.42 quintals
+1075                300
+6087                 40
+1186              20870
+19583              2474
+7214        5,799.33 kg
+11367             73000
+587             37kg/MT
+6341              18000
+30688              1182
+7883            0.55 kg
+30602              2799
+20688             1 420
+
+--- loss_quantity numeric describe
+count    4.359000e+03
+mean     6.435668e+04
+std      2.184664e+05
+min      0.000000e+00
+25%      1.022000e+03
+50%      7.000000e+03
+75%      3.600000e+04
+max      3.824000e+06
+
+--- loss_quantity negatives
+0
+
+--- loss_percentage == 0
+60
+
+--- loss_percentage > 50
+27
+
+--- top 12 loss_percentage rows
+                           country                        commodity  year food_supply_stage method_data_collection  loss_percentage
+10532                    Australia        Cauliflowers and broccoli  2013        Processing                 Survey            65.00
+13039            Republic of Korea                     Strawberries  2001         Transport      Literature Review            65.00
+28717     United States of America                          Papayas  2008        Households     Modelled Estimates            64.00
+27487  United Republic of Tanzania  Mangoes, guavas and mangosteens  2013            Trader                 Survey            63.00
+28193     United States of America              Carrots and turnips  2014            Retail      Literature Review            63.00
+27972     United States of America              Carrots and turnips  2018            Retail     Modelled Estimates            62.90
+9923                         India           Eggplants (aubergines)  2010           Harvest      Literature Review            62.50
+28001     United States of America                     Mustard seed  2018            Retail     Modelled Estimates            61.10
+28974     United States of America                     Mustard seed  2006            Retail     Modelled Estimates            60.70
+22635                     Viet Nam                             Rice  2018      Post-harvest      Literature Review            60.00
+22646                     Viet Nam                             Rice  2013           Storage      Literature Review            60.00
+26110                       Uganda                     Maize (corn)  2017           Storage      Literature Review            59.48
+
+--- rows with year >= 2024 (first 12)
+         country commodity  year method_data_collection                                                                                                                       reference  loss_percentage
+9069       India      Rice  2025      Literature Review                          Andriani, Lusi; Kusrini, Novira; Maswadi, (2024), Losses In Each Stage Of Rice Harvest And Postharvest             1.92
+9070       India      Rice  2025      Literature Review                          Andriani, Lusi; Kusrini, Novira; Maswadi, (2024), Losses In Each Stage Of Rice Harvest And Postharvest             1.74
+10551  Indonesia      Rice  2025      Literature Review                          Andriani, Lusi; Kusrini, Novira; Maswadi, (2024), Losses In Each Stage Of Rice Harvest And Postharvest             2.05
+10552  Indonesia      Rice  2024      Literature Review                                 E Ariningsih, (2024), An Overview Of Reducing Rice Yield Loss To Improve National Food Security             2.12
+10553  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             7.20
+10554  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             1.74
+10555  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             2.48
+10556  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption            20.12
+10557  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption            16.00
+10558  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             7.90
+10559  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             4.75
+10560  Indonesia      Rice  2024      Literature Review  EA Suryana; AVR Mauludyani; S Sumedi, (2024), Reducing Post-Harvest Loss And Waste Along The Rice Supply Chain And Consumption             2.50
+
+--- cells with extra/trailing whitespace per text column
+country                       0
+region                       84
+cpc_code                      0
+commodity                     0
+loss_percentage_original      6
+loss_quantity                 8
+activity                      0
+food_supply_stage             0
+treatment                    53
+cause_of_loss               128
+sample_size                  83
+method_data_collection        0
+reference                   118
+url                           0
+notes                       262
+
+===== OWID =====
+
+--- ghg columns
+['Entity', 'Year', 'Greenhouse gas emissions per kilogram']
+
+--- ghg 3 smallest
+          Entity  Year  Greenhouse gas emissions per kilogram
+11  Citrus Fruit  2010                                   0.39
+0         Apples  2010                                   0.43
+20          Nuts  2010                                   0.43
+
+--- ghg 3 largest
+              Entity  Year  Greenhouse gas emissions per kilogram
+3   Beef (beef herd)  2010                                  99.48
+13    Dark Chocolate  2010                                  46.65
+17     Lamb & Mutton  2010                                  39.72
+
+--- land columns
+['Entity', 'Year', 'Land use per kilogram']
+
+--- land 3 smallest
+              Entity  Year  Land use per kilogram
+32   Root Vegetables  2010                   0.33
+25  Other Vegetables  2010                   0.38
+22    Onions & Leeks  2010                   0.39
+
+--- land 3 largest
+              Entity  Year  Land use per kilogram
+17     Lamb & Mutton  2010                 369.81
+3   Beef (beef herd)  2010                 326.21
+10            Cheese  2010                  87.79
+
+--- water columns
+['Entity', 'Year', 'Freshwater withdrawals per kilogram']
+
+--- water 3 smallest
+            Entity  Year  Freshwater withdrawals per kilogram
+9          Cassava  2010                                  0.0
+22  Onions & Leeks  2010                                 14.3
+2           Barley  2010                                 17.1
+
+--- water 3 largest
+           Entity  Year  Freshwater withdrawals per kilogram
+10         Cheese  2010                               5605.2
+20           Nuts  2010                               4133.8
+15  Fish (farmed)  2010                               3691.3
+
+--- entities not present in all three files
+[]
+
+===== OFF =====
+
+--- rows sharing a duplicate code
+               code   created_t  last_modified_t
+2564  2954535000005  1648983193       1774662899
+7249  2954535000005  1648983193       1655109468
+
+--- columns that differ between the two duplicate rows
+['categories', 'categories_tags', 'data_quality_info_tags', 'data_quality_warnings_tags', 'environmental_score_data', 'environmental_score_grade', 'environmental_score_tags', 'emb_codes', 'images', 'informers_tags', 'ingredients_percent_analysis', 'ingredients_tags', 'ingredients_without_ciqual_codes_n', 'ingredients_without_ciqual_codes', 'ingredients', 'known_ingredients_n', 'labels', 'last_edit_dates_tags', 'last_editor', 'last_modified_by', 'last_modified_t', 'last_updated_t', 'manufacturing_places', 'misc_tags', 'no_nutrition_data', 'nutriments', 'nutriscore_grade', 'nutriscore_score', 'nutrition_data_per', 'origins', 'packaging_recycling_tags', 'packaging_shapes_tags', 'popularity_key', 'rev', 'stores', 'schema_version']
+
+[code] python type: str
+'79660020'
+
+[product_name] python type: list
+[{'lang': 'main', 'text': 'Stracchino degli angeli'}, {'lang': 'it', 'text': 'Stracchino degli angeli'}]
+
+[brands] python type: str
+'Comellini'
+
+[categories_tags] python type: list
+['en:dairies', 'en:fermented-foods', 'en:fermented-milk-products', 'en:cheeses', 'en:italian-cheeses', 'en:stracchino']
+
+[countries_tags] python type: list
+['en:italy']
+
+[nutriments] python type: list
+[{'name': 'saturated-fat', 'value': None, '100g': 17.0, 'serving': None, 'unit': 'g', 'prepared_value': None, 'prepared_100g': None, 'prepared_serving': None, 'prepared_unit': None}, {'name': 'energy-kj', 'value': None, '100g': 1126.4000244140625, 'serving': None, 'unit': 'kJ', 'prepared_value': None, 'prepared_100g': None, 'prepared_serving': None, 'prepared_unit': None}, {'name': 'energy', 'valu
+
+[ingredients] python type: str
+'[{"percent_max":100.0,"percent_min":20.0,"is_in_taxonomy":1,"percent_estimate":60.0,"vegan":"no","id":"en:pasteurised-goat-milk","text":"Pasterizirano kozje mlijeko","vegetarian":"yes","ciqual_food_code":null,"percent":null,"from_palm_oil":null,"ingredients":null,"ecobalyse_code":"milk","processing":null,"labels":null,"origins":null,"ecobalyse_proxy_code":null,"quantity":null,"quantity_g":null,"c
+
+[quantity] python type: str
+'200 g'
+
+[product_quantity] python type: str
+'200'
+
+[nutriscore_grade] python type: str
+'d'
+
+--- nutriscore_grade counts
+nutriscore_grade
+unknown           4447
+d                 3616
+e                 3354
+c                 2192
+b                  943
+a                  435
+not-applicable      10
+None                 3
+
+--- products tagged en:lebanon
+4
+
+--- columns that are 100% empty
+['main_countries_tags', 'new_additives_n', 'nucleotides_tags']

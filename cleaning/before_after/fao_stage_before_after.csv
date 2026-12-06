@@ -1,0 +1,32 @@
+level,label,rows
+before (food_supply_stage),Farm,10095
+before (food_supply_stage),Whole supply chain,6005
+before (food_supply_stage),Harvest,4156
+before (food_supply_stage),(missing),3391
+before (food_supply_stage),Storage,3212
+before (food_supply_stage),Transport,2090
+before (food_supply_stage),Retail,747
+before (food_supply_stage),Processing,437
+before (food_supply_stage),Wholesale,319
+before (food_supply_stage),Households,247
+before (food_supply_stage),Post-harvest,168
+before (food_supply_stage),Trader,104
+before (food_supply_stage),Market,101
+before (food_supply_stage),Export,50
+before (food_supply_stage),Packing,48
+before (food_supply_stage),Distribution,39
+before (food_supply_stage),Pre-harvest,24
+before (food_supply_stage),Food Services,23
+before (food_supply_stage),Collector,16
+before (food_supply_stage),Grading,12
+before (food_supply_stage),Stacking,1
+after (stage_group),Farm,14275
+after (stage_group),Whole supply chain,6005
+after (stage_group),Not specified,3391
+after (stage_group),Storage,3212
+after (stage_group),Transport & distribution,2195
+after (stage_group),Retail,747
+after (stage_group),Wholesale & markets,524
+after (stage_group),Processing,437
+after (stage_group),Households & food services,270
+after (stage_group),Post-harvest handling,229

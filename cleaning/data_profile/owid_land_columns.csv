@@ -1,0 +1,4 @@
+column,dtype,value_type,missing,missing_pct,n_unique,min,max,mean,median,std,negatives,over_100
+Entity,object,str,0,0.0,38,,,,,,,
+Year,int64,int64,0,0.0,1,2010.0,2010.0,2010.0,2010.0,0.0,0.0,38.0
+Land use per kilogram,float64,float64,0,0.0,38,0.33,369.81,27.8658,2.955,78.8077,0.0,2.0

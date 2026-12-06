@@ -1,0 +1,4 @@
+column,dtype,value_type,missing,missing_pct,n_unique,min,max,mean,median,std,negatives,over_100
+Entity,object,str,0,0.0,38,,,,,,,
+Year,int64,int64,0,0.0,1,2010.0,2010.0,2010.0,2010.0,0.0,0.0,38.0
+Greenhouse gas emissions per kilogram,float64,float64,0,0.0,34,0.39,99.48,10.0239,1.8,19.1724,0.0,0.0

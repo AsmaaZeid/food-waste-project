@@ -1,0 +1,4 @@
+column,dtype,value_type,missing,missing_pct,n_unique,min,max,mean,median,std,negatives,over_100
+Entity,object,str,0,0.0,38,,,,,,,
+Year,int64,int64,0,0.0,1,2010.0,2010.0,2010.0,2010.0,0.0,0.0,38.0
+Freshwater withdrawals per kilogram,float64,float64,0,0.0,38,0.0,5605.2,951.9711,408.1,1354.3662,0.0,29.0

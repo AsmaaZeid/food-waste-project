@@ -1,0 +1,31 @@
+match_type,loss_quantity_basis,rows
+exact,"assumed tonnes (FAO questionnaire, unit not stated)",1374
+exact,converted from million tonnes,1
+exact,converted from quintals,25
+exact,converted from thousand tonnes,5
+exact,not convertible (range or unusual format),10
+exact,"not convertible (rate, area or count unit)",23
+exact,stated kg,136
+exact,stated tonnes,32
+exact,unit not stated,59
+exact,,7375
+group,"assumed tonnes (FAO questionnaire, unit not stated)",1908
+group,converted from million tonnes,1
+group,converted from quintals,54
+group,converted from thousand tonnes,27
+group,not convertible (range or unusual format),20
+group,"not convertible (rate, area or count unit)",79
+group,stated kg,67
+group,stated tonnes,66
+group,unit not stated,82
+group,,9754
+none,"assumed tonnes (FAO questionnaire, unit not stated)",927
+none,converted from million tonnes,1
+none,converted from quintals,17
+none,converted from thousand tonnes,14
+none,not convertible (range or unusual format),3
+none,"not convertible (rate, area or count unit)",18
+none,stated kg,61
+none,stated tonnes,7
+none,unit not stated,33
+none,,9102

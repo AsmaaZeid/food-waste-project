@@ -1,0 +1,477 @@
+======================================================================
+DATASET: fao
+Rows: 31465  Columns: 18
+Full-row duplicates: 180
+
+Columns with missing values (top 25 by missing %):
+                column  dtype  missing  missing_pct
+         cause_of_loss object    30367        96.51
+                 notes object    29931        95.12
+             treatment object    29678        94.32
+           sample_size object    29603        94.08
+                region object    29429        93.53
+         loss_quantity object    26415        83.95
+                   url object     9342        29.69
+              activity object     7370        23.42
+     food_supply_stage object     3391        10.78
+             reference object       73         0.23
+method_data_collection object       36         0.11
+
+Numeric columns (range and invalid-value checks):
+         column    min    max      mean  median  negatives  over_100
+       m49_code    1.0  894.0  471.3016  454.00        0.0   28857.0
+           year 2000.0 2026.0 2010.6108 2011.00        0.0   31465.0
+loss_percentage    0.0   65.0    4.6832    2.65        0.0       0.0
+
+Categorical columns with inconsistent spelling/whitespace/case:
+  region: 5 values with variants, e.g. [['Amhara Region', 'Amhara region'], ['Bawku, Wa  Tamale, Yendi, and Techiman', 'Bawku, Wa Tamale, Yendi, and Techiman'], ['coastal and transition ecological zones of Ghana', 'coastal and transition ecological zones of Ghana ']]
+  commodity: 2 values with variants, e.g. [['Cheese from Whole Cow Milk', 'Cheese from whole cow milk'], ['Rice, Milled', 'Rice, milled']]
+  treatment: 10 values with variants, e.g. [['Aman Rice', 'Aman rice'], ['Aus Rice', 'Aus rice'], ['Boro Rice', 'Boro rice']]
+  cause_of_loss: 10 values with variants, e.g. [['Insect Damage', 'Insect damage'], ['Insects And Rodents', 'Insects and rodents'], ['Mechanical Damage', 'Mechanical damage']]
+  sample_size: 2 values with variants, e.g. [['5 national and regional chains with  2,900 stores', '5 national and regional chains with 2,900 stores'], ['72 Households', '72 households']]
+  reference: 2 values with variants, e.g. [['D. N. Manandhar, J. K. Ransom and N. P. Rajbhandari, (2000), Developing And Disseminating Technology To Reduce Post-Harvest Losses In Maize', 'D. N. Manandhar, J. K. Ransom and N. P. Rajbhandari, (2000), Developing And Disseminating Technology To Reduce Post-Harvest Losses In Maize  '], ['Saudi Grains Organization, (2019), Saudi FLW Baseline. Food Loss And Food Waste Index In The Kingdom Of Saudi Arabia', 'Saudi Grains Organization, (2019), Saudi Flw Baseline. Food Loss And Food Waste Index In The Kingdom Of Saudi Arabia']]
+  notes: 15 values with variants, e.g. [['According to a most conservative estimate, about 10% of the  cereals harvested in developing countries are lost annually (Chaudhry, 1982). Most of the Pakistani  scientists strongly believe that 10% post-harvest losses of wheat are not at all uncommon in our  country (Ahmad et al., 1992). The wheat grain losses are classified as i) pre-harvest grain loss due to  the birds, rodents and environmental; ii) harvest grain loss during harvesting of the crop; and iii) postharvest grain loss due to bundling, transporting, threshing and winnowing.  Muhammad Sattar et al. “Grain Losses of Wheat as Affected by Different Harvesting and Threshing  Techniques”    Harvesting losses with manual wheat harvesting varied from 3 to 7% after ripening of the crop  (Iqbalet al., 1980).     Similarly Ibupotoet al. (1991) investigated that average grain losses for traditional  methods during pre-harvest, harvest and post harvest stages were 10.9, 29 and 122.9 kg ha-1  or 0.28%, 0.77% and 3.28%, respectively whereas,     Zafarullah (1985) observed 2.1% total manual harvesting losses.     Singh et al. (1988) tested three tractor front mounted reapers, manufactured locally by FMI,  AMRI and Ittefaq on wheat crop in Pakistan. The wheat grain losses with these reapers were 1.19,  2.63 and 2.76%, respectively.     Sukhbiret al. (2007) compared the performance of reaper with  conventional method of manual harvesting of wheat crop with sickle to see the feasibility. They  recorded 5.8% to 11.8% harvesting losses with reaper.     Basavarajaet al. (2007) concluded that grain  losses during harvesting and threshing activity of wheat were 0.36 kg/q and 0.44 kg/q, respectively.  Bukhariet al. (1983) found that the average grain losses during conventional harvesting, bundling,  transporting, threshing, winnowing and cleaning were 3.67, 3.98, 0.24, 1.18, 2.46, and 4.53%,  respectively    Chaudhry (1979) estimated 2.01 and 1.2% grain  losses on account of tractor threshing and combine, respectively. The combine harvester not only  minimizes the post-harvest losses but also helps in shortening the harvesting period.   Shamabadi  (2012) while evaluating the performance of eight combines observed that time of harvesting, seed  moisture content, relative humidity, field topography and varietal characteristics are the major factors  affecting harvest losses. He concluded that mean total loss by different combines was 6.88% at wheat  harvesting stage.     Mirasi et al. (2013) measured grain losses of different wheat varieties with different  models of combine during harvest stage. They observed that average pre harvest losses in all fields of  study were 31.4 kg ha-1  accounting for 12.71 percent of total losses.       Bala et al. (1980) also reported  4.09% grain losses of wheat by traditional methods of harvesting and threshing.     AMRI (1987) found  2.2% wheat losses for combine as compared to 4.65% for reapers and about 7.5% for manual  harvesting.     Begum et al. (2012) found 0.51 kg/quintal grain losses of wheat during the threshing  activity. They concluded that threshing losses were mainly in the form of broken grains. They  observed 2.35 kg/quintal post-harvest losses at farm level. The harvesting losses have added up to  about 40.85 per cent.    . Grain losses of wheat as affected by different harvesting and threshing techniques  Harvesting  Technique  Grain losses (kg ha-1  ) Grain losses (%)  Harvesting Threshing Harvesting/  Threshing Harvesting Threshing Harvesting/  Threshing  Inc./  Dec.  Manual plus  thresher  164.37 58.26 222.63 3.16 1.12 4.28 48.55  Reaper plus  thresher  142.93 56.48 199.41 2.76 1.09 3.85 33.06  Combine  harvester  - - 149.87 - - 2.92 -', 'According to a most conservative estimate, about 10% of the  cereals harvested in developing countries are lost annually (Chaudhry, 1982). Most of the Pakistani  scientists strongly believe that 10% post-harvest losses of wheat are not at all uncommon in our  country (Ahmad et al., 1992). The wheat grain losses are classified as i) pre-harvest grain loss due to  the birds, rodents and environmental; ii) harvest grain loss during harvesting of the crop; and iii) postharvest grain loss due to bundling, transporting, threshing and winnowing.  Muhammad Sattar et al. “Grain Losses of Wheat as Affected by Different Harvesting and Threshing  Techniques”    Harvesting losses with manual wheat harvesting varied from 3 to 7% after ripening of the crop  (Iqbalet al., 1980).     Similarly Ibupotoet al. (1991) investigated that average grain losses for traditional  methods during pre-harvest, harvest and post harvest stages were 10.9, 29 and 122.9 kg ha-1  or 0.28%, 0.77% and 3.28%, respectively whereas,     Zafarullah (1985) observed 2.1% total manual harvesting losses.     Singh et al. (1988) tested three tractor front mounted reapers, manufactured locally by FMI,  AMRI and Ittefaq on wheat crop in Pakistan. The wheat grain losses with these reapers were 1.19,  2.63 and 2.76%, respectively.     Sukhbiret al. (2007) compared the performance of reaper with  conventional method of manual harvesting of wheat crop with sickle to see the feasibility. They  recorded 5.8% to 11.8% harvesting losses with reaper.     Basavarajaet al. (2007) concluded that grain  losses during harvesting and threshing activity of wheat were 0.36 kg/q and 0.44 kg/q, respectively.  Bukhariet al. (1983) found that the average grain losses during conventional harvesting, bundling,  transporting, threshing, winnowing and cleaning were 3.67, 3.98, 0.24, 1.18, 2.46, and 4.53%,  respectively    Chaudhry (1979) estimated 2.01 and 1.2% grain  losses on account of tractor threshing and combine, respectively. The combine harvester not only  minimizes the post-harvest losses but also helps in shortening the harvesting period.   Shamabadi  (2012) while evaluating the performance of eight combines observed that time of harvesting, seed  moisture content, relative humidity, field topography and varietal characteristics are the major factors  affecting harvest losses. He concluded that mean total loss by different combines was 6.88% at wheat  harvesting stage.     Mirasi et al. (2013) measured grain losses of different wheat varieties with different  models of combine during harvest stage. They observed that average pre harvest losses in all fields of  study were 31.4 kg ha-1  accounting for 12.71 percent of total losses. Bala et al. (1980) also reported  4.09% grain losses of wheat by traditional methods of harvesting and threshing. AMRI (1987) found  2.2% wheat losses for combine as compared to 4.65% for reapers and about 7.5% for manual  harvesting. Begum et al. (2012) found 0.51 kg/quintal grain losses of wheat during the threshing  activity. They concluded that threshing losses were mainly in the form of broken grains. They  observed 2.35 kg/quintal post-harvest losses at farm level. The harvesting losses have added up to  about 40.85 per cent.    . Grain losses of wheat as affected by different harvesting and threshing techniques  Harvesting  Technique  Grain losses (kg ha-1  ) Grain losses (%)  Harvesting Threshing Harvesting/  Threshing Harvesting Threshing Harvesting/  Threshing  Inc./  Dec.  Manual plus  thresher  164.37 58.26 222.63 3.16 1.12 4.28 48.55  Reaper plus  thresher  142.93 56.48 199.41 2.76 1.09 3.85 33.06  Combine  harvester  - - 149.87 - - 2.92 -', 'According to a most conservative estimate, about 10% of the  cereals harvested in developing countries are lost annually (Chaudhry, 1982). Most of the Pakistani  scientists strongly believe that 10% post-harvest losses of wheat are not at all uncommon in our  country (Ahmad et al., 1992). The wheat grain losses are classified as i) pre-harvest grain loss due to  the birds, rodents and environmental; ii) harvest grain loss during harvesting of the crop; and iii) postharvest grain loss due to bundling, transporting, threshing and winnowing.  Muhammad Sattar et al. “Grain Losses of Wheat as Affected by Different Harvesting and Threshing  Techniques”    Harvesting losses with manual wheat harvesting varied from 3 to 7% after ripening of the crop  (Iqbalet al., 1980). Similarly Ibupotoet al. (1991) investigated that average grain losses for traditional  methods during pre-harvest, harvest and post harvest stages were 10.9, 29 and 122.9 kg ha-1  or 0.28%,  0.77% and 3.28%, respectively whereas, Zafarullah (1985) observed 2.1% total manual harvesting  losses. Singh et al. (1988) tested three tractor front mounted reapers, manufactured locally by FMI,  AMRI and Ittefaq on wheat crop in Pakistan. The wheat grain losses with these reapers were 1.19,  2.63 and 2.76%, respectively. Sukhbiret al. (2007) compared the performance of reaper with  conventional method of manual harvesting of wheat crop with sickle to see the feasibility. They  recorded 5.8% to 11.8% harvesting losses with reaper. Basavarajaet al. (2007) concluded that grain  losses during harvesting and threshing activity of wheat were 0.36 kg/q and 0.44 kg/q, respectively.  Bukhariet al. (1983) found that the average grain losses during conventional harvesting, bundling,  transporting, threshing, winnowing and cleaning were 3.67, 3.98, 0.24, 1.18, 2.46, and 4.53%,  respectively    Chaudhry (1979) estimated 2.01 and 1.2% grain  losses on account of tractor threshing and combine, respectively. The combine harvester not only  minimizes the post-harvest losses but also helps in shortening the harvesting period. Shamabadi  (2012) while evaluating the performance of eight combines observed that time of harvesting, seed  moisture content, relative humidity, field topography and varietal characteristics are the major factors  affecting harvest losses. He concluded that mean total loss by different combines was 6.88% at wheat  harvesting stage. Mirasi et al. (2013) measured grain losses of different wheat varieties with different  models of combine during harvest stage. They observed that average pre harvest losses in all fields of  study were 31.4 kg ha-1  accounting for 12.71 percent of total losses. Bala et al. (1980) also reported  4.09% grain losses of wheat by traditional methods of harvesting and threshing. AMRI (1987) found  2.2% wheat losses for combine as compared to 4.65% for reapers and about 7.5% for manual  harvesting. Begum et al. (2012) found 0.51 kg/quintal grain losses of wheat during the threshing  activity. They concluded that threshing losses were mainly in the form of broken grains. They  observed 2.35 kg/quintal post-harvest losses at farm level. The harvesting losses have added up to  about 40.85 per cent.    . Grain losses of wheat as affected by different harvesting and threshing techniques  Harvesting  Technique  Grain losses (kg ha-1  ) Grain losses (%)  Harvesting Threshing Harvesting/  Threshing Harvesting Threshing Harvesting/  Threshing  Inc./  Dec.  Manual plus  thresher  164.37 58.26 222.63 3.16 1.12 4.28 48.55  Reaper plus  thresher  142.93 56.48 199.41 2.76 1.09 3.85 33.06  Combine  harvester  - - 149.87 - - 2.92 -'], ['Adopted from  Lu et al., 2019.', 'Adopted from Lu et al., 2019.'], ['After an average shelf-life at  the retailer level of 1–2 days', 'After an average shelf-life at the retailer level of 1–2 days']]
+
+Value counts for columns with 40 or fewer distinct values:
+--- year
+year
+2014    1905
+2009    1726
+2006    1712
+2016    1650
+2015    1623
+2010    1526
+2013    1503
+2017    1473
+2018    1442
+2001    1425
+2008    1399
+2011    1387
+2002    1349
+2005    1311
+2007    1300
+2003    1296
+2000    1273
+2012    1268
+2004    1229
+2019    1186
+2021    1053
+2020     953
+2022     231
+2024     155
+2023      80
+2025       5
+2026       5
+--- food_supply_stage
+food_supply_stage
+Farm                  10103
+Whole supply chain     6147
+Harvest                4160
+NaN                    3391
+Storage                3216
+Transport              2091
+Retail                  754
+Processing              441
+Wholesale               325
+Households              248
+Post-harvest            168
+Trader                  107
+Market                  101
+Export                   50
+Packing                  48
+Distribution             39
+Pre-harvest              24
+Food Services            23
+Collector                16
+Grading                  12
+Stacking                  1
+--- method_data_collection
+method_data_collection
+Modelled Estimates                                    19497
+FAO's annual Agriculture Production Questionnaires     4209
+Survey                                                 3220
+Literature Review                                      1694
+National Accounts                                      1275
+Controlled Experiment                                   629
+Case Study                                              528
+No Data Collection Specified                            207
+Expert Opinion                                          128
+FLW Protocol                                             41
+NaN                                                      36
+Census                                                    1
+======================================================================
+DATASET: owid_ghg
+Rows: 38  Columns: 3
+Full-row duplicates: 0
+
+Columns with missing values (top 25 by missing %):
+Empty DataFrame
+Columns: [column, dtype, missing, missing_pct]
+Index: []
+
+Numeric columns (range and invalid-value checks):
+                               column     min     max      mean  median  negatives  over_100
+                                 Year 2010.00 2010.00 2010.0000  2010.0        0.0      38.0
+Greenhouse gas emissions per kilogram    0.39   99.48   10.0239     1.8        0.0       0.0
+
+Categorical columns with inconsistent spelling/whitespace/case:
+  none found by whitespace/case check
+
+Value counts for columns with 40 or fewer distinct values:
+--- Entity
+Entity
+Apples               1
+Bananas              1
+Barley               1
+Beef (beef herd)     1
+Beef (dairy herd)    1
+Beet Sugar           1
+Berries & Grapes     1
+Brassicas            1
+Cane Sugar           1
+Cassava              1
+Cheese               1
+Citrus Fruit         1
+Coffee               1
+Dark Chocolate       1
+Eggs                 1
+Fish (farmed)        1
+Groundnuts           1
+Lamb & Mutton        1
+Maize                1
+Milk                 1
+Nuts                 1
+Oatmeal              1
+Onions & Leeks       1
+Other Fruit          1
+Other Pulses         1
+Other Vegetables     1
+Peas                 1
+Pig Meat             1
+Potatoes             1
+Poultry Meat         1
+Prawns (farmed)      1
+Rice                 1
+Root Vegetables      1
+Soy milk             1
+Tofu                 1
+Tomatoes             1
+Wheat & Rye          1
+Wine                 1
+--- Year
+Year
+2010    38
+--- Greenhouse gas emissions per kilogram
+Greenhouse gas emissions per kilogram
+0.43     3
+1.79     2
+0.98     2
+0.86     1
+1.18     1
+99.48    1
+1.53     1
+0.51     1
+33.30    1
+1.81     1
+23.88    1
+0.39     1
+28.53    1
+46.65    1
+4.67     1
+13.63    1
+3.20     1
+1.32     1
+39.72    1
+3.23     1
+1.70     1
+3.15     1
+0.50     1
+2.48     1
+1.05     1
+0.53     1
+12.31    1
+0.46     1
+9.87     1
+26.87    1
+4.45     1
+3.16     1
+2.09     1
+1.57     1
+======================================================================
+DATASET: owid_land
+Rows: 38  Columns: 3
+Full-row duplicates: 0
+
+Columns with missing values (top 25 by missing %):
+Empty DataFrame
+Columns: [column, dtype, missing, missing_pct]
+Index: []
+
+Numeric columns (range and invalid-value checks):
+               column     min     max      mean   median  negatives  over_100
+                 Year 2010.00 2010.00 2010.0000 2010.000        0.0      38.0
+Land use per kilogram    0.33  369.81   27.8658    2.955        0.0       2.0
+
+Categorical columns with inconsistent spelling/whitespace/case:
+  none found by whitespace/case check
+
+Value counts for columns with 40 or fewer distinct values:
+--- Entity
+Entity
+Apples               1
+Bananas              1
+Barley               1
+Beef (beef herd)     1
+Beef (dairy herd)    1
+Beet Sugar           1
+Berries & Grapes     1
+Brassicas            1
+Cane Sugar           1
+Cassava              1
+Cheese               1
+Citrus Fruit         1
+Coffee               1
+Dark Chocolate       1
+Eggs                 1
+Fish (farmed)        1
+Groundnuts           1
+Lamb & Mutton        1
+Maize                1
+Milk                 1
+Nuts                 1
+Oatmeal              1
+Onions & Leeks       1
+Other Fruit          1
+Other Pulses         1
+Other Vegetables     1
+Peas                 1
+Pig Meat             1
+Potatoes             1
+Poultry Meat         1
+Prawns (farmed)      1
+Rice                 1
+Root Vegetables      1
+Soy milk             1
+Tofu                 1
+Tomatoes             1
+Wheat & Rye          1
+Wine                 1
+--- Year
+Year
+2010    38
+--- Land use per kilogram
+Land use per kilogram
+0.63      1
+1.93      1
+1.11      1
+326.21    1
+43.24     1
+1.83      1
+2.41      1
+0.55      1
+2.04      1
+1.81      1
+87.79     1
+0.86      1
+21.62     1
+68.96     1
+6.27      1
+8.41      1
+9.11      1
+369.81    1
+2.94      1
+8.95      1
+12.96     1
+7.60      1
+0.39      1
+0.89      1
+15.57     1
+0.38      1
+7.46      1
+17.36     1
+0.88      1
+12.22     1
+2.97      1
+2.80      1
+0.33      1
+0.66      1
+3.52      1
+0.80      1
+3.85      1
+1.78      1
+======================================================================
+DATASET: owid_water
+Rows: 38  Columns: 3
+Full-row duplicates: 0
+
+Columns with missing values (top 25 by missing %):
+Empty DataFrame
+Columns: [column, dtype, missing, missing_pct]
+Index: []
+
+Numeric columns (range and invalid-value checks):
+                             column    min    max      mean  median  negatives  over_100
+                               Year 2010.0 2010.0 2010.0000  2010.0        0.0      38.0
+Freshwater withdrawals per kilogram    0.0 5605.2  951.9711   408.1        0.0      29.0
+
+Categorical columns with inconsistent spelling/whitespace/case:
+  none found by whitespace/case check
+
+Value counts for columns with 40 or fewer distinct values:
+--- Entity
+Entity
+Apples               1
+Bananas              1
+Barley               1
+Beef (beef herd)     1
+Beef (dairy herd)    1
+Beet Sugar           1
+Berries & Grapes     1
+Brassicas            1
+Cane Sugar           1
+Cassava              1
+Cheese               1
+Citrus Fruit         1
+Coffee               1
+Dark Chocolate       1
+Eggs                 1
+Fish (farmed)        1
+Groundnuts           1
+Lamb & Mutton        1
+Maize                1
+Milk                 1
+Nuts                 1
+Oatmeal              1
+Onions & Leeks       1
+Other Fruit          1
+Other Pulses         1
+Other Vegetables     1
+Peas                 1
+Pig Meat             1
+Potatoes             1
+Poultry Meat         1
+Prawns (farmed)      1
+Rice                 1
+Root Vegetables      1
+Soy milk             1
+Tofu                 1
+Tomatoes             1
+Wheat & Rye          1
+Wine                 1
+--- Year
+Year
+2010    38
+--- Freshwater withdrawals per kilogram
+Freshwater withdrawals per kilogram
+180.1     1
+114.5     1
+17.1      1
+1451.2    1
+2714.3    1
+217.7     1
+419.6     1
+119.4     1
+620.1     1
+0.0       1
+5605.2    1
+82.7      1
+25.9      1
+540.6     1
+577.7     1
+3691.3    1
+1852.3    1
+1802.8    1
+215.7     1
+628.2     1
+4133.8    1
+482.4     1
+14.3      1
+153.5     1
+435.7     1
+102.5     1
+396.6     1
+1795.8    1
+59.1      1
+660.0     1
+3515.4    1
+2248.4    1
+28.4      1
+27.8      1
+148.6     1
+369.8     1
+647.5     1
+78.9      1
+======================================================================
+DATASET: off
+Rows: 15000  Columns: 111
+Full-row duplicates: 0
+Duplicate product codes: 1
+
+Columns with missing values (top 25 by missing %):
+                       column   dtype  missing  missing_pct
+             nucleotides_tags  object    15000       100.00
+          main_countries_tags  object    15000       100.00
+              new_additives_n  object    15000       100.00
+              with_sweeteners float64    14998        99.99
+       unknown_nutrients_tags  object    14980        99.87
+                photographers  object    14967        99.78
+with_non_nutritive_sweeteners float64    14951        99.67
+                checkers_tags  object    14902        99.35
+               packaging_text  object    14740        98.27
+                      origins  object    14618        97.45
+     data_quality_errors_tags  object    14543        96.95
+                      editors  object    14507        96.71
+                  cities_tags  object    14478        96.52
+                    emb_codes  object    14468        96.45
+         manufacturing_places  object    14364        95.76
+                 owner_fields  object    14358        95.72
+                        owner  object    14358        95.72
+                         link  object    14329        95.53
+     packaging_recycling_tags  object    14323        95.49
+                minerals_tags  object    14069        93.79
+                vitamins_tags  object    14066        93.77
+                       stores  object    13724        91.49
+                 origins_tags  object    13641        90.94
+               emb_codes_tags  object    13579        90.53
+            no_nutrition_data  object    13544        90.29
+
+Numeric columns (range and invalid-value checks):
+                                column          min          max         mean       median  negatives  over_100
+                           additives_n          0.0 2.000000e+01 1.304600e+00 0.000000e+00        0.0       0.0
+                              complete          0.0 1.000000e+00 8.100000e-03 0.000000e+00        0.0       0.0
+                          completeness          0.1 1.100000e+00 5.844000e-01 5.750000e-01        0.0       0.0
+                             created_t 1332181678.0 1.796036e+09 1.604002e+09 1.597844e+09        0.0   15000.0
+             environmental_score_score        -30.0 1.160000e+02 3.361060e+01 3.400000e+01      903.0      38.0
+           ingredients_from_palm_oil_n          0.0 1.000000e+00 7.400000e-03 0.000000e+00        0.0       0.0
+                         ingredients_n          0.0 3.730000e+02 1.173600e+01 7.000000e+00        0.0      44.0
+          ingredients_percent_analysis         -1.0 1.000000e+00 8.366000e-01 1.000000e+00      361.0       0.0
+  ingredients_with_specified_percent_n          0.0 2.100000e+01 6.377000e-01 0.000000e+00        0.0       0.0
+ingredients_with_unspecified_percent_n          0.0 2.930000e+02 9.661800e+00 6.000000e+00        0.0      27.0
+    ingredients_without_ciqual_codes_n          0.0 3.460000e+02 5.917900e+00 3.000000e+00        0.0       8.0
+                   known_ingredients_n          0.0 1.380000e+02 1.009520e+01 7.000000e+00        0.0      20.0
+                          last_image_t 1337030729.0 1.796072e+09 1.649336e+09 1.648366e+09        0.0   13567.0
+                       last_modified_t 1459007228.0 1.796100e+09 1.756063e+09 1.774462e+09        0.0   15000.0
+                        last_updated_t 1707494808.0 1.796100e+09 1.776489e+09 1.774971e+09        0.0   14999.0
+                             max_imgid          1.0 3.850000e+02 3.677700e+00 2.000000e+00        0.0       1.0
+                            nova_group          1.0 4.000000e+00 3.352100e+00 4.000000e+00        0.0       0.0
+                      nutriscore_score        -12.0 4.800000e+01 1.360670e+01 1.400000e+01      377.0       0.0
+                        popularity_key          0.0 2.599950e+10 3.322891e+09 1.000000e+00        0.0    2153.0
+                                   rev          1.0 5.620000e+02 1.574690e+01 1.200000e+01        0.0      62.0
+                               scans_n          1.0 5.260000e+02 3.698400e+00 2.000000e+00        0.0      17.0
+                        unique_scans_n          1.0 5.010000e+02 2.991600e+00 1.000000e+00        0.0      16.0
+                 unknown_ingredients_n          0.0 3.400000e+02 2.464500e+00 1.000000e+00        0.0       8.0
+         with_non_nutritive_sweeteners          1.0 1.000000e+00 1.000000e+00 1.000000e+00        0.0       0.0
+                       with_sweeteners          1.0 1.000000e+00 1.000000e+00 1.000000e+00        0.0       0.0
+                        schema_version        999.0 1.004000e+03 1.002921e+03 1.003000e+03        0.0   15000.0
+
+Categorical columns with inconsistent spelling/whitespace/case:
+  categories: 17 values with variants, e.g. [['Bread', 'bread'], ['Breads', 'breads'], ['Cafe', 'cafe']]
+  compared_to_category: 4 values with variants, e.g. [['en:Groceries', 'en:groceries'], ['en:Labeled-cheeses', 'en:labeled-cheeses'], ['en:Milchprodukte', 'en:milchprodukte']]
+  emb_codes: 1 values with variants, e.g. [['FR 55.154.001 CE', 'Fr 55.154.001 ce']]
+  labels: 1 values with variants, e.g. [['en:PGI', 'en:pgi']]
+  manufacturing_places: 7 values with variants, e.g. [['Czech Republic', 'Czech republic'], ['France', 'france'], ['Germany', 'germany']]
+  origins: 2 values with variants, e.g. [['MADAGASCAR', 'Madagascar'], ['USA', 'usa']]
+  packaging: 26 values with variants, e.g. [['Cardboard Box', 'Cardboard box'], ['Carton', 'carton'], ['Carton, Feuille aluminium', 'carton, feuille aluminium']]
+  quantity: 24 values with variants, e.g. [['1 Kg', '1 kg'], ['10 Capsules', '10 capsules'], [' 100 g', '100 G', '100 g']]
+  serving_size: 68 values with variants, e.g. [['0.5 BAR (25 g)', '0.5 bar (25 g)'], ['0.5 BAR (30 g)', '0.5 bar (30 g)'], ['1 BAGEL (85 g)', '1 bagel (85 g)']]
+  stores: 23 values with variants, e.g. [['AhorraMás', 'Ahorramás'], ['ALDI', 'Aldi', 'aldi'], ['ALDI,Aldi Nord', 'Aldi,Aldi Nord']]

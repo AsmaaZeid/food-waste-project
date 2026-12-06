@@ -1,0 +1,12 @@
+loss_quantity_basis,rows
+"assumed tonnes (FAO questionnaire, unit not stated)",4209
+stated kg,264
+unit not stated,174
+"not convertible (rate, area or count unit)",120
+stated tonnes,105
+converted from quintals,96
+converted from thousand tonnes,46
+not convertible (range or unusual format),33
+converted from million tonnes,3
+(before part 2) rows with a stated kg or tonnes quantity,369
+(after part 2) rows with loss_quantity_kg,4723
