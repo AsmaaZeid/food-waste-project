@@ -4,6 +4,11 @@
 -- Run AFTER schema.sql, with psql or pgAdmin's "PSQL Tool"
 -- (NOT the normal Query Tool: \copy is a psql command).
 --
+-- Run it FROM THE REPOSITORY ROOT (the folder that contains data/ and sql/):
+--   psql -U postgres -d food_loss -f sql/load.sql
+-- The CSV paths below (data/clean/...) are relative to that folder, so the
+-- script works on any laptop without editing.
+--
 -- How it works:
 --   1. \copy each CSV, unchanged, into a TEMP staging table (all TEXT).
 --   2. Fill the normalized tables with INSERT ... SELECT DISTINCT,
@@ -14,9 +19,6 @@
 -- =====================================================================
 
 \set ON_ERROR_STOP on
-
--- >>> CHANGE THIS to the folder that holds the cleaned CSV files <<<
-\cd 'C:/Users/eiado/Desktop/Data Science Project/cleaned_datasets_final'
 
 SET search_path TO food_loss;
 
@@ -58,9 +60,9 @@ CREATE TEMP TABLE stg_map (
 );
 
 -- The column list on stg_fao leaves out row_no, so it is auto-numbered.
-\copy stg_fao (m49_code, country, region, cpc_code, commodity, year, loss_percentage, loss_percentage_original, loss_quantity, activity, food_supply_stage, treatment, cause_of_loss, sample_size, method_data_collection, reference, url, notes, stage_group, loss_quantity_value, loss_quantity_unit, loss_quantity_kg, loss_quantity_basis, is_aggregate, quantity_class, overlap_flag, in_total_scope) FROM 'fao_flw_clean.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
-\copy stg_owid FROM 'owid_footprints_clean.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
-\copy stg_map  FROM 'fao_commodity_owid_map.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy stg_fao (m49_code, country, region, cpc_code, commodity, year, loss_percentage, loss_percentage_original, loss_quantity, activity, food_supply_stage, treatment, cause_of_loss, sample_size, method_data_collection, reference, url, notes, stage_group, loss_quantity_value, loss_quantity_unit, loss_quantity_kg, loss_quantity_basis, is_aggregate, quantity_class, overlap_flag, in_total_scope) FROM 'data/clean/fao_flw_clean.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy stg_owid FROM 'data/clean/owid_footprints_clean.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy stg_map  FROM 'data/clean/fao_commodity_owid_map.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
 
 
 -- ---------------------------------------------------------------------

@@ -1,13 +1,17 @@
 -- Q1: Average food loss % by supply-chain stage group
--- Shows which stage of the supply chain loses the highest share of food.
+-- Shows which stage of the supply chain loses the highest share of food
+-- (regional aggregates such as World and Africa are excluded).
 SELECT sg.group_name,
        ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct,
        COUNT(*)                          AS records
 FROM food_loss.loss_record  lr,
      food_loss.supply_stage ss,
-     food_loss.stage_group  sg
+     food_loss.stage_group  sg,
+     food_loss.country      co
 WHERE ss.stage_id       = lr.stage_id
   AND sg.stage_group_id = ss.stage_group_id
+  AND co.m49_code       = lr.m49_code
+  AND co.is_aggregate   = false
 GROUP BY sg.group_name
 ORDER BY avg_loss_pct DESC;
 
@@ -47,34 +51,45 @@ WHERE rank_in_group = 1
 ORDER BY avg_loss_pct DESC;
 
 
---Q3: Top 10 commodities by average loss %
-
-
-SELECT c.commodity_name,  ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct, COUNT(*) AS records
-
-FROM food_loss.commodity c, food_loss.loss_record lr
-WHERE c.cpc_code = lr.cpc_code
-
-
-GROUP BY c.commodity_name
-HAVING COUNT(*)>=30
-ORDER BY avg_loss_pct DESC
-LIMIT 10;
+-- Q3: Middle East focus countries vs the rest of the world
+-- Shows whether Jordan, Palestine, Egypt and Saudi Arabia lose a larger share
+-- of food than other countries (regional aggregates excluded).
+SELECT CASE
+           WHEN co.country_name IN ('Jordan', 'Palestine', 'Egypt', 'Saudi Arabia')
+           THEN 'Middle East (Jordan, Palestine, Egypt, Saudi Arabia)'
+           ELSE 'Rest of the world'
+       END                               AS region_group,
+       COUNT(DISTINCT co.country_name)   AS countries,
+       COUNT(*)                          AS records,
+       ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct
+FROM food_loss.loss_record lr,
+     food_loss.country     co
+WHERE co.m49_code     = lr.m49_code
+  AND co.is_aggregate = false
+GROUP BY region_group
+HAVING COUNT(*) >= 30
+ORDER BY avg_loss_pct DESC;
 
 
 
 
 -- Q4: Commodities whose average loss % is above the overall average
--- Shows which foods lose more than the typical record (subquery = overall average).
+-- Shows which foods lose more than the typical record (subquery = overall
+-- average); regional aggregates are excluded in both parts.
 SELECT c.commodity_name,
        ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct,
        COUNT(*)                          AS records
-FROM food_loss.commodity c, food_loss.loss_record lr
-WHERE c.cpc_code = lr.cpc_code
+FROM food_loss.commodity c, food_loss.loss_record lr, food_loss.country co
+WHERE c.cpc_code      = lr.cpc_code
+  AND co.m49_code     = lr.m49_code
+  AND co.is_aggregate = false
 GROUP BY c.commodity_name
 HAVING COUNT(*) >= 30
-   AND AVG(lr.loss_percentage) > (SELECT AVG(loss_percentage)
-                                  FROM food_loss.loss_record)
+   AND AVG(lr.loss_percentage) > (SELECT AVG(lr2.loss_percentage)
+                                  FROM food_loss.loss_record lr2,
+                                       food_loss.country     co2
+                                  WHERE co2.m49_code     = lr2.m49_code
+                                    AND co2.is_aggregate = false)
 ORDER BY avg_loss_pct DESC;
 
 
@@ -157,22 +172,27 @@ LIMIT 10;
 
 
 --Q8: Activities with the highest loss (Drying, Threshing, Storage…)
-
+-- Shows which handling activities are linked to the highest average share of
+-- food lost (through the bridge table loss_activity; aggregates excluded).
 SELECT a.activity_name,   ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct
-FROM food_loss.activity a, food_loss.loss_record lr, food_loss.loss_activity la
+FROM food_loss.activity a, food_loss.loss_record lr, food_loss.loss_activity la,
+     food_loss.country co
 WHERE a.activity_id = la.activity_id  AND la.loss_id = lr.loss_id
+  AND co.m49_code = lr.m49_code  AND co.is_aggregate = false
 GROUP BY a.activity_name
 HAVING COUNT(*)>=30
 ORDER BY avg_loss_pct DESC;
 
 
 --Q9: Loss % by data collection method
-
+-- Shows whether reported losses differ by how the data was collected, e.g.
+-- modelled estimates vs surveys (aggregates and methods with < 30 records excluded).
 SELECT cm.method_name,   ROUND(AVG(lr.loss_percentage), 2) AS avg_loss_pct , COUNT(*) AS records
 
-FROM food_loss.collection_method cm, food_loss.loss_record lr
+FROM food_loss.collection_method cm, food_loss.loss_record lr, food_loss.country co
 
 WHERE cm.method_id = lr.method_id
+  AND co.m49_code = lr.m49_code  AND co.is_aggregate = false
 
 GROUP BY cm.method_name
 HAVING COUNT(*)>=30

@@ -8,9 +8,9 @@ How to set up the PostgreSQL database on your computer and connect Power BI to i
 
 - **PostgreSQL 15 or newer** + **pgAdmin** (both come with the PostgreSQL installer)
 - **Power BI Desktop**
-- These files:
-  - `SQL/schema.sql`, `SQL/load.sql`, `SQL/Queries.sql`
-  - the folder `cleaned_datasets_final/` (the CSV files)
+- A copy of this repository. Everything needed is inside it:
+  - `sql/schema.sql`, `sql/load.sql`, `sql/queries.sql`
+  - `data/clean/` (the cleaned CSV files)
 
 ---
 
@@ -23,20 +23,22 @@ pgAdmin → right-click **Databases** → **Create → Database…** → name it
 Right-click `food_loss` → **Query Tool** → open `schema.sql` → press **F5**.
 
 **c) Load the data**
-1. Open `load.sql` in any text editor and change **line 19** to *your* CSV folder:
-   ```
-   \cd 'C:/Users/YOUR_NAME/.../cleaned_datasets_final'
-   ```
-   Use forward slashes `/` and keep the quotes.
-2. Run it from **PowerShell** (type your PostgreSQL password when asked):
+No editing needed: `load.sql` reads the CSVs from `data/clean/`, relative to the repository folder.
+1. Open **PowerShell** and go to the repository folder (the one that contains `data/` and `sql/`):
    ```powershell
-   & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -U postgres -d food_loss -f "C:\Users\YOUR_NAME\...\SQL\load.sql"
+   cd "C:\path\to\food-waste-project"
+   ```
+2. Run the load script (type your PostgreSQL password when asked):
+   ```powershell
+   & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -U postgres -d food_loss -f sql/load.sql
    ```
    Change `18` to your PostgreSQL version if different.
 3. At the end you should see a table of row counts with **loss_record = 31281**.
 
+It must be run **from the repository folder**; otherwise psql can't find `data/clean/...`.
+
 **d) Create the Power BI view**
-In the Query Tool, open `Queries.sql`, select the **Q10** `CREATE OR REPLACE VIEW ...` block and press **F5**.
+In the Query Tool, open `queries.sql`, select the **Q10** `CREATE OR REPLACE VIEW ...` block and press **F5**.
 Check it worked:
 ```sql
 SELECT COUNT(*) FROM food_loss.v_loss_powerbi;   -- should return 31281
@@ -102,5 +104,5 @@ One row = one food-loss measurement (31,281 rows).
 | `syntax error at or near "\"` | `load.sql` must be run with **psql** (PowerShell command above), not the Query Tool |
 | `could not find a "" to execute` (pgAdmin PSQL Tool) | Use the PowerShell command instead |
 | `relation ... does not exist` | Run `schema.sql` first, and write table names as `food_loss.table_name` |
-| Can't find the view in Power BI | Run the Q10 block in `Queries.sql`, then refresh the Navigator |
+| Can't find the view in Power BI | Run the Q10 block in `queries.sql`, then refresh the Navigator |
 | Row count is not 31281 | Re-run `schema.sql`, then `load.sql`, then the view |
