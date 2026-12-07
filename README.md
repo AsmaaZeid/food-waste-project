@@ -22,7 +22,7 @@
 2. Our World in Data, environmental impacts of food (Poore & Nemecek 2018) — https://ourworldindata.org/grapher/ghg-per-kg-poore → PostgreSQL
 3. Open Food Facts product database — https://huggingface.co/datasets/openfoodfacts/product-database → MongoDB
 
-Shared key between the two databases: `food_group` (see `data/food_groups.csv`).
+Shared key between the two databases: `owid_food_product` (e.g. "Cheese", "Coffee"; see `data/clean/owid_footprints_clean.csv`).
 
 ## Repository layout
 ```
