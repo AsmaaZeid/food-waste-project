@@ -1,3 +1,19 @@
+"""
+Masri - Data preprocessing (FAO, OWID, Open Food Facts).
+
+Run from the project root:
+python cleaning/cleaning_script.py
+python cleaning/cleaning_script_part2.py
+python cleaning/cleaning_script_part3.py
+python cleaning/final_validation.py
+
+Input: data/raw/
+Output: data/clean/
+Cleaning log: cleaning/cleaning_log.csv
+Before-and-after evidence: cleaning/before_after/
+
+Original raw datasets are not modified.
+"""
 import json
 import re
 from datetime import datetime, timezone

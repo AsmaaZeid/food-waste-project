@@ -1,5 +1,5 @@
 category_key,off_category_tag,owid_food_product,match_type,note,products_in_subset
 cheese,en:cheeses,Cheese,exact,Same food,3751
-bread,en:breads,,none,No bread item in OWID; 'Wheat & Rye' not used because it is unconfirmed whether it means bread or grain,3750
+bread,en:breads,Wheat & Rye,group,"Bread is mostly wheat flour; WRAP's version of Poore & Nemecek labels this item ""Wheat/rye (bread)""",3750
 coffee,en:coffees,Coffee,exact,Same food,3751
 dark_chocolate,en:dark-chocolates,Dark Chocolate,exact,Same food,3750

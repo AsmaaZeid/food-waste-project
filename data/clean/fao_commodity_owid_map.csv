@@ -103,7 +103,7 @@ cpc_code,commodity,owid_food_product,match_type,note,fao_rows,rows_with_quantity
 01599.10,"Edible roots and tubers with high starch or inulin content, n.e., fresh",,none,No OWID product for this food,16,11
 01599.20,"Edible roots and tubers with high starch or inulin content, n.e.c., dry",,none,No OWID product for this food,5,0
 01610,"Coffee, green",Coffee,group,Green (unroasted) coffee; OWID Coffee is the finished product,8,8
-01640,Cocoa beans,,none,No OWID product for this food,7,5
+01640,Cocoa beans,Dark Chocolate,group,Cocoa beans are the main ingredient of dark chocolate; approximate group match,7,5
 01651,"Pepper (Piper spp.), raw",,none,No OWID product for this food,46,0
 01652,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",,none,No OWID product for this food,70,11
 01654,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",,none,No OWID product for this food,27,2
