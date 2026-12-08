@@ -52,9 +52,11 @@ _GROUPS = {
     "Pig Meat": ["21113.02"],
     "Poultry Meat": ["21121", "21124"],
     "Coffee": ["01610"],
+    "Dark Chocolate": ["01640"],
 }
 GROUP = {code: product for product, codes in _GROUPS.items() for code in codes}
 NOTES = {
+    "01640": "Cocoa beans are the main ingredient of dark chocolate; approximate group match",
     "0113": "FAO 'Rice' is paddy rice; OWID Rice is the finished product",
     "23162": "Husked rice, not fully milled", "23161.03": "Broken rice", "23161.01": "Milled (husked) rice",
     "0111": "Wheat grain; OWID item is Wheat & Rye", "0116": "Rye grain; OWID item is Wheat & Rye",
@@ -78,8 +80,8 @@ NOTES = {
 
 OFF_CATEGORIES = [
     ("cheese", "en:cheeses", "Cheese", "exact", "Same food"),
-    ("bread", "en:breads", None, "none",
-     "No bread item in OWID; 'Wheat & Rye' not used because it is unconfirmed whether it means bread or grain"),
+    ("bread", "en:breads", "Wheat & Rye", "group",
+     'Bread is mostly wheat flour; WRAP\'s version of Poore & Nemecek labels this item "Wheat/rye (bread)"'),
     ("coffee", "en:coffees", "Coffee", "exact", "Same food"),
     ("dark_chocolate", "en:dark-chocolates", "Dark Chocolate", "exact", "Same food"),
 ]
@@ -238,7 +240,7 @@ add_log("OFF", "Products carry no shared category label to link them to the FAO/
         "Added category_keys (array: cheese, bread, coffee, dark_chocolate) from categories_tags; "
         "wrote off_category_owid_map.csv", len(off) - none_cat,
         "Lets MongoDB group products by the same food categories used in the FAO-OWID map. "
-        "Bread has no OWID match and is left 'none'.")
+        "Bread is mapped to Wheat & Rye as an approximate group match.")
 
 # 4. Write, log, validate
 fao.to_csv(CLEAN / "fao_flw_clean.csv", index=False, encoding="utf-8")
