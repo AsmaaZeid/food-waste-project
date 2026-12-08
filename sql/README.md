@@ -37,12 +37,10 @@ No editing needed: `load.sql` reads the CSVs from `data/clean/`, relative to the
 
 It must be run **from the repository folder**; otherwise psql can't find `data/clean/...`.
 
-**d) Create the Power BI view**
-In the Query Tool, open `queries.sql`, select the **Q10** `CREATE OR REPLACE VIEW ...` block and press **F5**.
-Check it worked:
-```sql
-SELECT COUNT(*) FROM food_loss.v_loss_powerbi;   -- should return 31281
-```
+**d) Create the Power BI views**
+In the Query Tool, open `queries.sql` and press **F5** to run the whole file.
+It creates the flat view (**Q10**) and the star schema views (**Q11**), and ends with a check table:
+`fact_loss` = **31281**, and both "without a match / region" rows = **0**.
 
 ---
 
@@ -51,15 +49,48 @@ SELECT COUNT(*) FROM food_loss.v_loss_powerbi;   -- should return 31281
 1. **Home → Get Data → More… → PostgreSQL database → Connect**
 2. Server: `localhost` · Database: `food_loss` · Mode: **Import** → OK
 3. Choose the **Database** tab → user `postgres` + your password → Connect
-4. In the Navigator, tick **food_loss.v_loss_powerbi** → **Load**
+4. In the Navigator, tick the **star schema** views → **Load**:
+   `fact_loss`, `dim_country`, `dim_commodity`, `dim_stage`, `dim_method`, `dim_year`
+5. In **Model view**, check these relationships (Power BI usually creates them itself).
+   All are **one-to-many**, **single** filter direction, dimension → fact:
+
+   | From (one side) | To (many side) |
+   |---|---|
+   | `dim_country[m49_code]` | `fact_loss[m49_code]` |
+   | `dim_commodity[cpc_code]` | `fact_loss[cpc_code]` |
+   | `dim_stage[stage_key]` | `fact_loss[stage_key]` |
+   | `dim_method[method_id]` | `fact_loss[method_id]` |
+   | `dim_year[year]` | `fact_loss[year]` |
+
+6. Set-up tips:
+   - **Map:** use `dim_country[map_name]` and set its **Data category → Country/Region**.
+   - **Supply-chain order:** select `dim_stage[stage_group]` → **Sort by column → `stage_group_order`**,
+     so charts run from Farm to Households instead of alphabetically.
+   - **MongoDB results:** relate them to `dim_commodity[food_product]` (same names as `owid_food_product`).
 
 **SSL / certificate error?**
 File → Options and settings → **Data source settings** → select the PostgreSQL source →
 **Edit Permissions** → untick **Encrypt connections** → OK, then connect again.
 
+> `v_loss_powerbi` (Q10) is the same data as one flat table. Use it for quick checks;
+> use the star schema views for the dashboard.
+
 ---
 
-## 3. The data in `v_loss_powerbi`
+## 3. The data
+
+### Star schema
+
+| View | One row per | Main columns |
+|---|---|---|
+| `fact_loss` | loss record (31,281) | keys (`m49_code`, `cpc_code`, `stage_key`, `method_id`, `year`) + measures below |
+| `dim_country` | country (157) | `country_name`, `map_name`, `region` (UN M49: Africa, Americas, Asia, Europe, Oceania, or *Regional aggregate*), `is_aggregate`, `is_arab_world` (Arab League member with at least 10 records: 9 countries) |
+| `dim_commodity` | commodity (196) | `commodity_name`, `food_product`, `match_type`, footprint per kg |
+| `dim_stage` | stage (21) | `stage_name`, `stage_group`, `stage_group_order` (0 = *Not specified*) |
+| `dim_method` | method (11) | `method_name`, `is_modelled` |
+| `dim_year` | year (27) | `year` |
+
+### Column meanings (flat view `v_loss_powerbi`; the same names are used in the star views)
 
 One row = one food-loss measurement (31,281 rows).
 
@@ -104,5 +135,6 @@ One row = one food-loss measurement (31,281 rows).
 | `syntax error at or near "\"` | `load.sql` must be run with **psql** (PowerShell command above), not the Query Tool |
 | `could not find a "" to execute` (pgAdmin PSQL Tool) | Use the PowerShell command instead |
 | `relation ... does not exist` | Run `schema.sql` first, and write table names as `food_loss.table_name` |
-| Can't find the view in Power BI | Run the Q10 block in `queries.sql`, then refresh the Navigator |
+| Can't find the views in Power BI | Run the whole `queries.sql`, then refresh the Navigator |
+| Countries missing on the map | Use `map_name` (not `country_name`) and set Data category → Country/Region |
 | Row count is not 31281 | Re-run `schema.sql`, then `load.sql`, then the view |
