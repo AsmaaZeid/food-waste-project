@@ -1,0 +1,200 @@
+products,category_key,material
+396,bread,en:plastic
+77,bread,en:paper
+48,bread,en:pp-5-polypropylene
+27,bread,en:cardboard
+21,bread,en:ldpe-4-low-density-polyethylene
+15,bread,en:paper-and-plastic
+12,bread,en:o-7-other-plastics
+10,bread,en:metal
+7,bread,en:paperboard
+5,bread,en:recyclable-plastic
+5,bread,en:non-corrugated-cardboard
+4,bread,en:pe-7-polyethylene
+4,bread,en:composite-material
+4,bread,es:PlÃ¡stico
+2,bread,en:aluminium
+2,bread,en:mixed-plastics
+2,bread,en:soft-plastic
+2,bread,de:Folie
+2,bread,en:hdpe-2-high-density-polyethylene
+2,bread,en:fsc-paper
+2,bread,en:plastic-miscellaneous-metals
+1,bread,de:PE/OPP
+1,bread,"de:07, Kunststoff"
+1,bread,en:paper-or-cardboard
+1,bread,xx:84-c-ldpe
+1,bread,"en:PP 5 - Polypropylene, cardboard"
+1,bread,en:corrugated-cardboard
+1,bread,en:adhesive-tape
+1,bread,fr:Plastique et métal
+1,bread,en:pet-1-polyethylene-terephthalate
+1,bread,de:Papier und Kunststoff
+1,bread,xx:92-c-alu
+1,bread,en:paper-packaging
+1,bread,en:ps-6-polystyrene
+1,bread,en:clear-glass
+1,bread,bg:фолио кухненско
+1,bread,en:pet-transparent
+1,bread,fr:PPS
+1,bread,xx:81-c-pet
+1,bread,en:unknown
+1,bread,en:paper bag
+1,bread,en:Plastic bag
+1,bread,xx:evoh
+1,bread,es:papel y plastico
+412,cheese,en:plastic
+46,cheese,en:cardboard
+42,cheese,en:pp-5-polypropylene
+38,cheese,en:paper
+30,cheese,en:aluminium
+25,cheese,en:o-7-other-plastics
+16,cheese,en:wood
+13,cheese,en:metal
+12,cheese,en:non-corrugated-cardboard
+11,cheese,en:pet-1-polyethylene-terephthalate
+11,cheese,en:paperboard
+8,cheese,en:ps-6-polystyrene
+3,cheese,en:ldpe-4-low-density-polyethylene
+2,cheese,en:clear-glass
+2,cheese,en:wax
+2,cheese,en:paper-and-plastic
+2,cheese,es:PlÃ¡stico
+2,cheese,xx:90-c-ldpe
+1,cheese,en:Film
+1,cheese,en:pvc-3-polyvinyl-chloride
+1,cheese,en:hdpe-2-high-density-polyethylene
+1,cheese,es:PlÃ¡stico de base biolÃ³gica
+1,cheese,en:unknown
+1,cheese,pl:C/PAP/HDPE/ALU
+1,cheese,fr:Feuille
+1,cheese,de:PAO/PEM
+1,cheese,fr:emballage plastique
+1,cheese,de:Pappkarton
+1,cheese,xx:81-c-pp
+1,cheese,en:pe-7-polyethylene
+1,cheese,en:recyclable-plastic
+1,cheese,en:paper-and-cardboard-plastic-aluminium
+1,cheese,de:07
+1,cheese,en:pet-transparent
+1,cheese,ro:41 aluminiu
+1,cheese,en:LDPE/PET/EVOH
+1,cheese,en:corrugated-cardboard
+351,coffee,en:plastic
+143,coffee,en:cardboard
+119,coffee,en:aluminium
+76,coffee,en:glass
+72,coffee,en:paper
+34,coffee,en:pp-5-polypropylene
+32,coffee,en:metal
+24,coffee,en:clear-glass
+22,coffee,xx:90-c-ldpe
+16,coffee,en:ldpe-4-low-density-polyethylene
+13,coffee,en:o-7-other-plastics
+13,coffee,en:pet-1-polyethylene-terephthalate
+12,coffee,en:steel
+12,coffee,en:non-corrugated-cardboard
+11,coffee,en:paperboard
+10,coffee,en:other-paper
+10,coffee,en:pe-7-polyethylene
+8,coffee,en:hdpe-2-high-density-polyethylene
+8,coffee,en:paper-and-plastic
+5,coffee,en:unknown
+4,coffee,en:fsc-cardboard
+4,coffee,fr:PE 7 - PolyÃ©thylÃ¨ne
+3,coffee,xx:84-c-pap
+2,coffee,xx:90-c-pp
+2,coffee,en:paper-and-fibreboard-miscellaneous-metals
+2,coffee,en:plastic-aluminium
+2,coffee,en:green-glass
+2,coffee,en:light-sort-glass
+2,coffee,en:kraft-paper
+2,coffee,en:recyclable-plastic
+2,coffee,en:plastic-miscellaneous-metals
+2,coffee,en:paper-or-cardboard
+1,coffee,fr:matériau biosourcé
+1,coffee,xx:90-c-pet
+1,coffee,en:recycled-cardboard
+1,coffee,"de:PP 5 - Polypropylen, LDPE 04"
+1,coffee,it:>PE+PP<7
+1,coffee,en:sticker
+1,coffee,fr:90 C/CPP;21PAP
+1,coffee,en:mdpe-medium-density-polyethylene
+1,coffee,en:pet-colored
+1,coffee,en:paper-and-cardboard-plastic-aluminium
+1,coffee,ro:PP/LDPE
+1,coffee,fr:Dosettes en polyéthylènes et aluminium - pack en plastique
+1,coffee,en:ps-6-polystyrene
+1,coffee,de:PAP
+1,coffee,fr:plastique recyclable et non composable chez soi
+1,coffee,en:pure-pak-sense
+1,coffee,fr:PE 7 - PolyÃÂ©thylÃÂ¨ne
+1,coffee,en:glass-plastic
+1,coffee,xx:81-c-pap
+1,coffee,en:recycled-plastic
+1,coffee,en:lined card
+1,coffee,de:Folie
+1,coffee,en:light-aluminium
+1,coffee,en:composite-material
+1,coffee,en:pet-transparent
+1,coffee,es:Cartone non ondulato
+1,coffee,vi:carton
+361,dark_chocolate,en:cardboard
+262,dark_chocolate,en:paper
+259,dark_chocolate,en:aluminium
+237,dark_chocolate,en:plastic
+57,dark_chocolate,en:paperboard
+43,dark_chocolate,en:metal
+32,dark_chocolate,en:pp-5-polypropylene
+32,dark_chocolate,en:non-corrugated-cardboard
+7,dark_chocolate,en:o-7-other-plastics
+6,dark_chocolate,en:fsc-cardboard
+5,dark_chocolate,en:cellulose
+5,dark_chocolate,fr:Carton et aluminium
+4,dark_chocolate,en:light-aluminium
+3,dark_chocolate,xx:81-c-pap
+3,dark_chocolate,es:PlÃ¡stico
+3,dark_chocolate,en:pet-1-polyethylene-terephthalate
+3,dark_chocolate,en:fsc-paper
+2,dark_chocolate,en:unknown
+2,dark_chocolate,fr:Sachet kraft
+2,dark_chocolate,en:baking-paper
+2,dark_chocolate,es:PlÃÂ¡stico
+2,dark_chocolate,en:recyclable-plastic
+2,dark_chocolate,es:CartÃÂ³n duro
+2,dark_chocolate,en:recycled-paper
+2,dark_chocolate,en:metal-foil
+2,dark_chocolate,en:biodegradable-plastic
+2,dark_chocolate,en:composite-material
+1,dark_chocolate,en:italpack
+1,dark_chocolate,en:Paper (with metallic ink)
+1,dark_chocolate,xx:82-c-pap
+1,dark_chocolate,en:pla-polylactic-acid
+1,dark_chocolate,sk:PAP
+1,dark_chocolate,en:ps-6-polystyrene
+1,dark_chocolate,en:wood
+1,dark_chocolate,en:ldpe-4-low-density-polyethylene
+1,dark_chocolate,fr:PP 5 - PolypropylÃÂ¨ne
+1,dark_chocolate,en:paper-and-plastic
+1,dark_chocolate,en:hdpe-2-high-density-polyethylene
+1,dark_chocolate,en:Card paper
+1,dark_chocolate,en:Aluminum foil
+1,dark_chocolate,de:pape
+1,dark_chocolate,es:cartÃ³n ondulado
+1,dark_chocolate,it:carta PAP 21
+1,dark_chocolate,en:glass
+1,dark_chocolate,es:CartÃ³n no ondulado
+1,dark_chocolate,en:recycled-cardboard
+1,dark_chocolate,fr:papier épais
+1,dark_chocolate,fr:Papier et aluminium
+1,dark_chocolate,en:armed-cardboard
+1,dark_chocolate,pt:Embalagem de Polipropileno
+1,dark_chocolate,en:Foil
+1,dark_chocolate,en:Compostable Material
+1,dark_chocolate,en:aluminium-foil
+1,dark_chocolate,en:pvc-3-polyvinyl-chloride
+1,dark_chocolate,en:pe-7-polyethylene
+1,dark_chocolate,it:alluminio ALU 41
+1,dark_chocolate,en:organic
+1,dark_chocolate,xx:82-c-alu
+1,dark_chocolate,es:CartÃÂ³n no ondulado

@@ -1,0 +1,571 @@
+
+=== Q1 healthy French cheeses ===
+{
+	"_id" : "3173980033089",
+	"brands" : "Verneuil",
+	"completeness" : 1.100000023841858,
+	"nova_group" : 3,
+	"nutriscore_grade" : "c",
+	"product_name" : [
+		{
+			"text" : "La faisselle de chèvre"
+		},
+		{
+			"text" : "La faisselle de chèvre"
+		}
+	]
+}
+{
+	"_id" : "3262970805253",
+	"brands" : "Alsace Lait",
+	"completeness" : 1.100000023841858,
+	"nova_group" : 3,
+	"nutriscore_grade" : "c",
+	"product_name" : [
+		{
+			"text" : "Fromage blanc Bibeleskaes nature 7.8% MG"
+		},
+		{
+			"text" : "Fromage blanc Bibeleskaes nature 7.8% MG"
+		}
+	]
+}
+{
+	"_id" : "3262970805635",
+	"brands" : "Petite France",
+	"completeness" : 0.987500011920929,
+	"nova_group" : 3,
+	"nutriscore_grade" : "a",
+	"product_name" : [
+		{
+			"text" : "Fromage Frais 0,2% MG"
+		},
+		{
+			"text" : "Fromage Frais 0,2% MG"
+		}
+	]
+}
+{
+	"_id" : "3270727702250",
+	"brands" : "Daco Bello",
+	"completeness" : 0.987500011920929,
+	"nova_group" : 3,
+	"nutriscore_grade" : "c",
+	"product_name" : [
+		{
+			"text" : "Graines de courge grillées salées"
+		},
+		{
+			"text" : "Graines de courge grillées salées"
+		}
+	]
+}
+{
+	"_id" : "3350030211318",
+	"brands" : "Monoprix",
+	"completeness" : 0.987500011920929,
+	"nova_group" : 3,
+	"nutriscore_grade" : "c",
+	"product_name" : [
+		{
+			"text" : "Petits Suisses Nature (10,4 % MG) - (12 pots de 60 g)"
+		},
+		{
+			"text" : "Petits Suisses Nature (10,4 % MG) - (12 pots de 60 g)"
+		}
+	]
+}
+
+=== Q2 sugary 'dark' chocolate - count + top 3 by worst Nutri-Score ===
+{ "matching_products" : 201 }
+
+=== Q2b top 3 ===
+{
+	"_id" : "3046920028424",
+	"brands" : "Lindt Excellence",
+	"nutriscore_grade" : "e",
+	"nutriscore_score" : 32,
+	"product_name" : [
+		{
+			"text" : "Caramel with a Touch of Sea Salt Dark Chocolate"
+		},
+		{
+			"text" : "Caramel with a Touch of Sea Salt Dark Chocolate"
+		}
+	]
+}
+{
+	"_id" : "3760145843586",
+	"brands" : "La Cure Gourmande",
+	"nutriscore_grade" : "e",
+	"nutriscore_score" : 32,
+	"product_name" : [
+		{
+			"text" : "Chocolat noir orange"
+		},
+		{
+			"text" : "Chocolat noir orange"
+		}
+	]
+}
+{
+	"_id" : "4000417089700",
+	"brands" : "Ritter Sport",
+	"nutriscore_grade" : "e",
+	"nutriscore_score" : 32,
+	"product_name" : [
+		{
+			"text" : "Ritter Sport Test Schokolade Nugat 97g"
+		},
+		{
+			"text" : "Ritter Sport Test Schokolade Nugat 97g"
+		}
+	]
+}
+
+=== Q3 average nutrients per 100 g by category ===
+{
+	"products" : 3343,
+	"category" : "bread",
+	"nutrient" : "proteins",
+	"avg_per_100g" : 9.25
+}
+{
+	"products" : 3216,
+	"category" : "bread",
+	"nutrient" : "salt",
+	"avg_per_100g" : 1.36
+}
+{
+	"products" : 3238,
+	"category" : "bread",
+	"nutrient" : "saturated-fat",
+	"avg_per_100g" : 1.16
+}
+{
+	"products" : 3275,
+	"category" : "bread",
+	"nutrient" : "sugars",
+	"avg_per_100g" : 4.21
+}
+{
+	"products" : 3344,
+	"category" : "cheese",
+	"nutrient" : "proteins",
+	"avg_per_100g" : 20.4
+}
+{
+	"products" : 3228,
+	"category" : "cheese",
+	"nutrient" : "salt",
+	"avg_per_100g" : 1.54
+}
+{
+	"products" : 3294,
+	"category" : "cheese",
+	"nutrient" : "saturated-fat",
+	"avg_per_100g" : 16.56
+}
+{
+	"products" : 3222,
+	"category" : "cheese",
+	"nutrient" : "sugars",
+	"avg_per_100g" : 1.31
+}
+{
+	"products" : 1915,
+	"category" : "coffee",
+	"nutrient" : "proteins",
+	"avg_per_100g" : 6.34
+}
+{
+	"products" : 1844,
+	"category" : "coffee",
+	"nutrient" : "salt",
+	"avg_per_100g" : 0.28
+}
+{
+	"products" : 1497,
+	"category" : "coffee",
+	"nutrient" : "saturated-fat",
+	"avg_per_100g" : 2.2
+}
+{
+	"products" : 1529,
+	"category" : "coffee",
+	"nutrient" : "sugars",
+	"avg_per_100g" : 8.5
+}
+{
+	"products" : 3536,
+	"category" : "dark_chocolate",
+	"nutrient" : "proteins",
+	"avg_per_100g" : 7.87
+}
+{
+	"products" : 3327,
+	"category" : "dark_chocolate",
+	"nutrient" : "salt",
+	"avg_per_100g" : 0.14
+}
+{
+	"products" : 3495,
+	"category" : "dark_chocolate",
+	"nutrient" : "saturated-fat",
+	"avg_per_100g" : 22.86
+}
+{
+	"products" : 3490,
+	"category" : "dark_chocolate",
+	"nutrient" : "sugars",
+	"avg_per_100g" : 30.45
+}
+
+=== Q4 Nutri-Score distribution per category ===
+{ "category" : "bread", "grade" : "a", "n" : 368, "pct" : 11.8 }
+{ "category" : "bread", "grade" : "b", "n" : 325, "pct" : 10.4 }
+{ "category" : "bread", "grade" : "c", "n" : 1542, "pct" : 49.4 }
+{ "category" : "bread", "grade" : "d", "n" : 724, "pct" : 23.2 }
+{ "category" : "bread", "grade" : "e", "n" : 159, "pct" : 5 }
+{ "category" : "cheese", "grade" : "a", "n" : 65, "pct" : 2 }
+{ "category" : "cheese", "grade" : "b", "n" : 47, "pct" : 1.4 }
+{ "category" : "cheese", "grade" : "c", "n" : 484, "pct" : 15.3 }
+{ "category" : "cheese", "grade" : "d", "n" : 2182, "pct" : 69.1 }
+{ "category" : "cheese", "grade" : "e", "n" : 378, "pct" : 11.9 }
+{ "category" : "coffee", "grade" : "a", "n" : 1, "pct" : 0.1 }
+{ "category" : "coffee", "grade" : "b", "n" : 568, "pct" : 58.4 }
+{ "category" : "coffee", "grade" : "c", "n" : 125, "pct" : 12.8 }
+{ "category" : "coffee", "grade" : "d", "n" : 81, "pct" : 8.3 }
+{ "category" : "coffee", "grade" : "e", "n" : 196, "pct" : 20.1 }
+{ "category" : "dark_chocolate", "grade" : "b", "n" : 3, "pct" : 0 }
+{ "category" : "dark_chocolate", "grade" : "c", "n" : 41, "pct" : 1.2 }
+{ "category" : "dark_chocolate", "grade" : "d", "n" : 629, "pct" : 19 }
+{ "category" : "dark_chocolate", "grade" : "e", "n" : 2621, "pct" : 79.5 }
+
+=== Q5 OFF vs OWID carbon footprint per category ===
+{
+	"products_with_co2" : 1546,
+	"category" : "bread",
+	"off_avg_co2_per_kg" : 1.35
+}
+{
+	"products_with_co2" : 3084,
+	"category" : "cheese",
+	"owid_food_product" : "Cheese",
+	"off_avg_co2_per_kg" : 5.62,
+	"owid_ghg_per_kg" : 23.88,
+	"owid_land_m2_per_kg" : 87.79,
+	"owid_water_l_per_kg" : 5605.2
+}
+{
+	"products_with_co2" : 1565,
+	"category" : "coffee",
+	"owid_food_product" : "Coffee",
+	"off_avg_co2_per_kg" : 9.66,
+	"owid_ghg_per_kg" : 28.53,
+	"owid_land_m2_per_kg" : 21.62,
+	"owid_water_l_per_kg" : 25.9
+}
+{
+	"products_with_co2" : 3531,
+	"category" : "dark_chocolate",
+	"owid_food_product" : "Dark Chocolate",
+	"off_avg_co2_per_kg" : 17.89,
+	"owid_ghg_per_kg" : 46.65,
+	"owid_land_m2_per_kg" : 68.96,
+	"owid_water_l_per_kg" : 540.6
+}
+
+=== Q6 top 3 packaging materials per category ===
+{
+	"category" : "bread",
+	"top3" : [
+		{
+			"material" : "en:plastic",
+			"n" : 396
+		},
+		{
+			"material" : "en:paper",
+			"n" : 77
+		},
+		{
+			"material" : "en:pp-5-polypropylene",
+			"n" : 48
+		}
+	]
+}
+{
+	"category" : "cheese",
+	"top3" : [
+		{
+			"material" : "en:plastic",
+			"n" : 412
+		},
+		{
+			"material" : "en:cardboard",
+			"n" : 46
+		},
+		{
+			"material" : "en:pp-5-polypropylene",
+			"n" : 42
+		}
+	]
+}
+{
+	"category" : "coffee",
+	"top3" : [
+		{
+			"material" : "en:plastic",
+			"n" : 351
+		},
+		{
+			"material" : "en:cardboard",
+			"n" : 143
+		},
+		{
+			"material" : "en:aluminium",
+			"n" : 119
+		}
+	]
+}
+{
+	"category" : "dark_chocolate",
+	"top3" : [
+		{
+			"material" : "en:cardboard",
+			"n" : 361
+		},
+		{
+			"material" : "en:paper",
+			"n" : 262
+		},
+		{
+			"material" : "en:aluminium",
+			"n" : 259
+		}
+	]
+}
+
+=== Q7 text search 'espresso arabica' - top 5 by relevance ===
+{
+	"_id" : "4066447232752",
+	"brands" : "dmBio",
+	"product_name" : [
+		{
+			"text" : "Espresso ganze Bohnen"
+		},
+		{
+			"text" : "Espresso ganze Bohnen"
+		},
+		{
+			"text" : "Espresso çekirdek kahve"
+		},
+		{
+			"text" : "إسبريسو حبوب كاملة"
+		},
+		{
+			"text" : "Espresso whole beans"
+		},
+		{
+			"text" : "Эспрессо в зёрнах"
+		},
+		{
+			"text" : "Espresso, całe ziarna"
+		},
+		{
+			"text" : "Espresso, dendikên tevde"
+		},
+		{
+			"text" : "Espresso en grano entero"
+		},
+		{
+			"text" : "Espresso en grains entiers"
+		},
+		{
+			"text" : "Espresso boabe întregi"
+		},
+		{
+			"text" : "Espresso in grani interi"
+		},
+		{
+			"text" : "Espresso hele bonen"
+		},
+		{
+			"text" : "Espresso em grão"
+		}
+	],
+	"score" : 7.916666666666668
+}
+{
+	"_id" : "3560071234010",
+	"brands" : "Carrefour",
+	"product_name" : [
+		{
+			"text" : "ESPRESSO N°5 100% ARABICA"
+		},
+		{
+			"text" : "Espresso Verfijnd en fruitig"
+		},
+		{
+			"text" : "Espresso Delicato e fruttato"
+		},
+		{
+			"text" : "ESPRESSO N°5 100% ARABICA"
+		},
+		{
+			"text" : "Espresso"
+		},
+		{
+			"text" : "Espresso Delicat și fructat"
+		},
+		{
+			"text" : "Espresso Delikatna i owocowa"
+		},
+		{
+			"text" : "Espresso Delicate and fruity"
+		}
+	],
+	"score" : 6.708333333333335
+}
+{
+	"_id" : "3560071431976",
+	"brands" : "Carrefour",
+	"product_name" : [
+		{
+			"text" : "Espresso forte"
+		},
+		{
+			"text" : "Espresso Forte"
+		},
+		{
+			"text" : "Espresso Forte"
+		},
+		{
+			"text" : "Espresso Forte"
+		},
+		{
+			"text" : "Espresso forte"
+		},
+		{
+			"text" : "Espresso Forte"
+		},
+		{
+			"text" : "Espresso Tare"
+		}
+	],
+	"score" : 5.25
+}
+{
+	"_id" : "3560071432157",
+	"brands" : "Selection, Carrefour",
+	"product_name" : [
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		},
+		{
+			"text" : "Espresso Vanilata"
+		}
+	],
+	"score" : 5.25
+}
+{
+	"_id" : "3560071432249",
+	"brands" : "Carrefour",
+	"product_name" : [
+		{
+			"text" : "Espresso brazil"
+		},
+		{
+			"text" : "Espresso Brazilië"
+		},
+		{
+			"text" : "Espresso Brazilia"
+		},
+		{
+			"text" : "Espresso Brazil"
+		},
+		{
+			"text" : "Espresso Brazil"
+		},
+		{
+			"text" : "Espresso Brasil"
+		},
+		{
+			"text" : "Espresso brazil"
+		}
+	],
+	"score" : 5.25
+}
+
+=== Q8 top 8 countries by number of products ===
+{ "_id" : "en:france", "products" : 5461 }
+{ "_id" : "en:united-states", "products" : 2051 }
+{ "_id" : "en:spain", "products" : 1454 }
+{ "_id" : "en:germany", "products" : 1443 }
+{ "_id" : "en:italy", "products" : 1155 }
+{ "_id" : "en:united-kingdom", "products" : 610 }
+{ "_id" : "en:switzerland", "products" : 544 }
+{ "_id" : "en:belgium", "products" : 441 }
+
+=== Q9 field coverage per category ===
+{
+	"_id" : "bread",
+	"products" : 3750,
+	"with_ingredients" : 2216,
+	"with_packagings" : 665,
+	"with_agribalyse_co2" : 1546,
+	"with_nova_group" : 2117
+}
+{
+	"_id" : "cheese",
+	"products" : 3751,
+	"with_ingredients" : 1812,
+	"with_packagings" : 585,
+	"with_agribalyse_co2" : 3084,
+	"with_nova_group" : 1673
+}
+{
+	"_id" : "coffee",
+	"products" : 3749,
+	"with_ingredients" : 1573,
+	"with_packagings" : 942,
+	"with_agribalyse_co2" : 1565,
+	"with_nova_group" : 1164
+}
+{
+	"_id" : "dark_chocolate",
+	"products" : 3749,
+	"with_ingredients" : 2301,
+	"with_packagings" : 966,
+	"with_agribalyse_co2" : 3531,
+	"with_nova_group" : 2191
+}
+
+=== INDEX 1: compound index on category_key + nutriscore_grade + completeness ===
+BEFORE index | plan: SORT <- SORT_KEY_GENERATOR <- COLLSCAN | nReturned=65 keysExamined=0 docsExamined=14999 time_ms=54
+AFTER  index | plan: FETCH <- IXSCAN(idx_cat_grade_completeness) | nReturned=65 keysExamined=65 docsExamined=65 time_ms=0
+
+=== INDEX 2: multikey index on countries_tags (array field) ===
+BEFORE index | plan: COLLSCAN | nReturned=4 keysExamined=0 docsExamined=14999 time_ms=16
+AFTER  index | plan: FETCH <- IXSCAN(idx_countries) | nReturned=4 keysExamined=4 docsExamined=4 time_ms=0
+
+indexes now on products:
+  _id_ {"_id":1}
+  text_name_brand {"_fts":"text","_ftsx":1}
+  idx_cat_grade_completeness {"category_key":1,"nutriscore_grade":1,"completeness":-1}
+  idx_countries {"countries_tags":1}

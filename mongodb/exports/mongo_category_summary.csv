@@ -1,0 +1,5 @@
+category_key,products,products_with_co2,off_avg_co2_kgco2e_per_kg,known_nutriscore,owid_food_product,owid_ghg_kgco2e_per_kg,owid_land_m2_per_kg,owid_water_l_per_kg,avg_proteins_g_per_100g,avg_salt_g_per_100g,avg_saturated-fat_g_per_100g,avg_sugars_g_per_100g,pct_nutriscore_d_or_e
+bread,3750,1546,1.35,3118,,,,,9.26,1.36,1.17,4.22,28.3
+cheese,3751,3084,5.62,3156,Cheese,23.88,87.79,5605.2,20.41,1.55,16.57,1.31,81.1
+coffee,3749,1565,9.67,971,Coffee,28.53,21.62,25.9,6.34,0.28,2.2,8.51,28.5
+dark_chocolate,3749,3531,17.89,3294,Dark Chocolate,46.65,68.96,540.6,7.88,0.15,22.86,30.45,98.7
