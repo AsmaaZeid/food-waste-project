@@ -23,4 +23,4 @@ column, so use the script for consistency.
 MongoDB 4.0.3 (legacy `mongo` shell, pymongo 4.6.3) during development, and re-run on MongoDB 9.0.8 with mongosh (Windows, Python 3.14), with the same results. Execution times in explain() differ per machine; the plans and documents-examined counts do not.
 
 ## AI-use statement (course policy)
-Claude (Anthropic) was used to help draft and debug the queries and scripts, and draft the contribution write-up. All queries were run, checked against the data, and are understood by the author.
+An AI assistant was used to help draft and debug the queries and scripts, and draft the contribution write-up. All queries were run, checked against the data, and are understood by the author.

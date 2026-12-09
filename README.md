@@ -82,7 +82,7 @@ $env:PGPASSWORD = "<your postgres password>"
 & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -U postgres -d food_loss -f sql/load.sql
 & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -U postgres -d food_loss -P pager=off -f sql/queries.sql
 ```
-Expected: `loss_record = 31281` after the load; `queries.sql` prints the 10 query results and creates the Power BI views (`fact_loss = 31281`). Details and troubleshooting: `sql/README.md`.
+Expected: `loss_record = 31281` after the load; `queries.sql` prints the results of the analysis queries (Q1–Q9) and creates the Power BI views (Q10 flat view, Q11 star schema; `fact_loss = 31281`). Details and troubleshooting: `sql/README.md`.
 
 ### 5. MongoDB (Kevin)
 ```
@@ -99,7 +99,7 @@ py integration/integrate.py
 Expected: `linked to PostgreSQL: 4`. Writes `integration/combined_by_food_product.csv` and `integration/integration_chart.png`. Details: `integration/README.md`.
 
 ### 7. Dashboard (Mohammed, Eiad)
-Open `powerbi/*.pbix` in Power BI Desktop. If asked, point the PostgreSQL source to `localhost`, database `food_loss`. A PDF export of each page is in `powerbi/`.
+Open `powerbi/food_loss_model.pbix` in Power BI Desktop. To refresh the data, go to Transform data → Data source settings: point the PostgreSQL source to `localhost`, database `food_loss` (untick "Encrypt connections" if Power BI reports an SSL error), and point the CSV source to your copy of `integration/combined_by_food_product.csv`. The PDF export of the three pages is `powerbi/food_loss_dashboard.pdf`.
 
 ## Use of AI tools
 _To be completed by all members before submission: where and how AI tools were used, by whom, and confirmation that each member can explain their own work._
