@@ -42,7 +42,7 @@ report/          report.pdf, slides.pdf, sql_vs_mongodb.md
 3. Run cleaning: _command_
 4. Build PostgreSQL: _commands_
 5. Build MongoDB: _commands_
-6. Run integration: `python integration/integrate.py`
+6. Run integration: `$env:PGPASSWORD = "<your postgres password>"`, then `py integration/integrate.py` (needs both databases loaded; see integration/README.md)
 7. Open the dashboard: `powerbi/*.pbix`
 
 ## Use of AI tools
