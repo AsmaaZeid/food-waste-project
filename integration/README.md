@@ -7,7 +7,7 @@
 | File | What it is |
 |---|---|
 | `combined_by_food_product.csv` | One row per OWID food product found in either database (31 rows): the 4 linked foods first, then foods found only in PostgreSQL, each group sorted by CO₂ wasted per kg produced |
-| `integration_chart.png` | Two charts for the 4 food products found in both databases |
+| `integration_chart.png` | Four charts for the 4 food products found in both databases: CO₂, freshwater and land wasted per kg produced, and farm vs label CO₂ |
 
 ## How to run
 
@@ -43,20 +43,24 @@ Defaults: PostgreSQL `localhost:5432`, database `food_loss`, user `postgres`; Mo
 | `farm_land_m2_per_kg` | PostgreSQL | Land use per kg, m² |
 | `found_in` | computed | `both stores`, `PostgreSQL only` or `MongoDB only` |
 | `co2_wasted_per_kg_produced` | computed (PostgreSQL inputs) | `fao_avg_loss_pct / 100 × farm_co2_per_kg`: kg of CO₂ thrown away with lost food for every kg produced |
+| `water_wasted_l_per_kg_produced` | computed (PostgreSQL inputs) | `fao_avg_loss_pct / 100 × farm_water_l_per_kg`: litres of freshwater thrown away with lost food for every kg produced |
+| `land_wasted_m2_per_kg_produced` | computed (PostgreSQL inputs) | `fao_avg_loss_pct / 100 × farm_land_m2_per_kg`: m² of land used for food that is lost, per kg produced |
 | `farm_vs_label_co2_ratio` | computed (needs both stores) | `farm_co2_per_kg / off_label_co2_per_kg`: how many times higher the farm estimate is than the label figure |
 
 ## Results (9 Dec 2026)
 
-| Food | Loss records | Avg loss % | CO₂ wasted per kg produced | Farm vs label CO₂ |
-|---|---|---|---|---|
-| Dark Chocolate | 7 | 7.76 | 3.62 kg | 2.6× |
-| Coffee | 10 | 4.12 | 1.18 kg | 3.0× |
-| Cheese | 14 | 0.54 | 0.13 kg | 4.2× |
-| Wheat & Rye | 2,579 | 3.44 | 0.05 kg | 1.2× |
+| Food | Loss records | Avg loss % | CO₂ wasted (kg) | Water wasted (L) | Land wasted (m²) | Farm vs label CO₂ |
+|---|---|---|---|---|---|---|
+| Dark Chocolate | 7 | 7.76 | 3.62 | 42.0 | 5.35 | 2.6× |
+| Coffee | 10 | 4.12 | 1.18 | 1.1 | 0.89 | 3.0× |
+| Cheese | 14 | 0.54 | 0.13 | 30.3 | 0.47 | 4.2× |
+| Wheat & Rye | 2,579 | 3.44 | 0.05 | 22.3 | 0.13 | 1.2× |
+
+Wasted amounts are per kg of the food produced. **The ranking depends on the cost:** coffee wastes much CO₂ but almost no water, while cheese wastes little CO₂ but a lot of water.
 
 ## Note on the two metrics
 
-`co2_wasted_per_kg_produced` uses only PostgreSQL columns, so it is filled for all 31 foods. The highest value overall is **Lamb & Mutton (9.98 kg CO₂ per kg produced, 13 records)**, which has no packaged products in our MongoDB sample. `farm_vs_label_co2_ratio` is the metric that needs both stores, so it exists only for the 4 linked foods.
+The three *wasted per kg produced* metrics use only PostgreSQL columns, so they are filled for all 31 foods. Across all of them, **Lamb & Mutton** is highest on every cost (9.98 kg CO₂, 453 L water, 92.9 m² land per kg produced, from 13 records), and it has no packaged products in our MongoDB sample. `farm_vs_label_co2_ratio` is the metric that needs both stores, so it exists only for the 4 linked foods.
 
 ## Limitations
 

@@ -8,7 +8,9 @@ What it does
      products on shelves look like (number of products, CO2 on the label, Nutri-Score).
   3. Joins the two results on owid_food_product and adds two metrics:
        - co2_wasted_per_kg_produced = avg loss % x farm CO2 per kg (both inputs from PostgreSQL)
-         ("for every kg produced, how many kg of CO2 are thrown away with the lost food")
+         ("for every kg produced, how many kg of CO2 are thrown away with the lost food");
+         water_wasted_l_per_kg_produced and land_wasted_m2_per_kg_produced the same way
+         for freshwater (litres) and land use (m2), so all three costs in the guiding question are covered
        - farm_vs_label_co2_ratio = farm CO2 per kg (PostgreSQL/OWID) / label CO2 per kg (MongoDB/OFF)
          ("two lenses on the same food"; this one needs BOTH stores)
   4. Saves integration/combined_by_food_product.csv and integration/integration_chart.png,
@@ -106,6 +108,9 @@ def combine(pg, mongo):
                                              "right_only": "PostgreSQL only"})
     # metric 1 (PostgreSQL inputs only): kg CO2 wasted for every kg of this food produced
     both["co2_wasted_per_kg_produced"] = (both.fao_avg_loss_pct / 100 * both.farm_co2_per_kg).round(3)
+    # same idea for the other two costs named in the guiding question
+    both["water_wasted_l_per_kg_produced"] = (both.fao_avg_loss_pct / 100 * both.farm_water_l_per_kg).round(1)
+    both["land_wasted_m2_per_kg_produced"] = (both.fao_avg_loss_pct / 100 * both.farm_land_m2_per_kg).round(3)
     # metric 2 (needs both stores): farm-level footprint vs footprint printed on shelf products
     both["farm_vs_label_co2_ratio"] = (both.farm_co2_per_kg / both.off_label_co2_per_kg).round(1)
     for c in ("off_products", "fao_loss_records", "fao_countries"):
@@ -117,18 +122,26 @@ def save_chart(rows, path):
     rows = rows.sort_values("co2_wasted_per_kg_produced", ascending=True).copy()
     # show how many FAO loss records each bar rests on, so small samples are visible
     rows["label"] = [f"{n} (n={r})" for n, r in zip(rows.owid_food_product, rows.fao_loss_records)]
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 3.8))
-    ax1.barh(rows.label, rows.co2_wasted_per_kg_produced, color="#2f6f9f")
-    ax1.set_title("CO₂ wasted per kg produced\n(avg loss % × farm CO₂ per kg)", fontsize=10)
-    ax1.set_xlabel("kg CO₂e lost per kg produced")
+    fig, axes = plt.subplots(2, 2, figsize=(11, 6.8))
+    (ax1, ax2), (ax3, ax4) = axes
+    blue, orange = "#2f6f9f", "#e0a030"
+    ax1.barh(rows.label, rows.co2_wasted_per_kg_produced, color=blue)
+    ax1.set_title("CO\u2082 wasted per kg produced\n(avg loss % \u00d7 farm CO\u2082 per kg)", fontsize=10)
+    ax1.set_xlabel("kg CO\u2082e lost per kg produced")
+    ax2.barh(rows.label, rows.water_wasted_l_per_kg_produced, color=blue)
+    ax2.set_title("Freshwater wasted per kg produced\n(avg loss % \u00d7 farm water per kg)", fontsize=10)
+    ax2.set_xlabel("litres lost per kg produced")
+    ax3.barh(rows.label, rows.land_wasted_m2_per_kg_produced, color=blue)
+    ax3.set_title("Land wasted per kg produced\n(avg loss % \u00d7 farm land per kg)", fontsize=10)
+    ax3.set_xlabel("m\u00b2 lost per kg produced")
     y = range(len(rows))
-    ax2.barh([i + 0.2 for i in y], rows.farm_co2_per_kg, height=0.4, label="Farm studies (OWID)", color="#2f6f9f")
-    ax2.barh([i - 0.2 for i in y], rows.off_label_co2_per_kg, height=0.4, label="Product labels (Open Food Facts)",
-             color="#e0a030")
-    ax2.set_yticks(list(y), rows.label)
-    ax2.set_title("Two lenses on the same food\n(kg CO₂e per kg)", fontsize=10)
-    ax2.legend(fontsize=8, loc="lower right")
-    for ax in (ax1, ax2):
+    ax4.barh([i + 0.2 for i in y], rows.farm_co2_per_kg, height=0.4, label="Farm studies (OWID)", color=blue)
+    ax4.barh([i - 0.2 for i in y], rows.off_label_co2_per_kg, height=0.4, label="Product labels (Open Food Facts)",
+             color=orange)
+    ax4.set_yticks(list(y), rows.label)
+    ax4.set_title("Two lenses on the same food\n(kg CO\u2082e per kg)", fontsize=10)
+    ax4.legend(fontsize=8, loc="lower right")
+    for ax in (ax1, ax2, ax3, ax4):
         ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
@@ -159,7 +172,7 @@ def main():
                         for r in unlinked.itertuples()))
     cols = ["owid_food_product", "off_category", "off_products", "fao_loss_records", "fao_countries",
             "fao_avg_loss_pct", "farm_co2_per_kg", "off_label_co2_per_kg", "farm_vs_label_co2_ratio",
-            "co2_wasted_per_kg_produced", "pct_nutriscore_d_or_e"]
+            "co2_wasted_per_kg_produced", "water_wasted_l_per_kg_produced", "land_wasted_m2_per_kg_produced"]
     print()
     print(linked[cols].to_string(index=False))
 
@@ -168,7 +181,8 @@ def main():
     both = both.assign(_o=both.found_in.map(order)).sort_values(["_o", "co2_wasted_per_kg_produced"],
                                                                  ascending=[True, False]).drop(columns="_o")
     csv_cols = ["owid_food_product", "found_in",
-                "co2_wasted_per_kg_produced", "farm_vs_label_co2_ratio",                  # computed metrics
+                "co2_wasted_per_kg_produced", "water_wasted_l_per_kg_produced",           # computed metrics
+                "land_wasted_m2_per_kg_produced", "farm_vs_label_co2_ratio",
                 "fao_loss_records", "fao_countries", "fao_avg_loss_pct",                   # PostgreSQL
                 "farm_co2_per_kg", "farm_water_l_per_kg", "farm_land_m2_per_kg",           # PostgreSQL
                 "off_category", "off_products", "off_label_co2_per_kg", "pct_nutriscore_d_or_e"]  # MongoDB
