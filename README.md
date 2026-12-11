@@ -1,6 +1,6 @@
 # Food Waste & Its Climate Cost — Intro to Data Science Sustainability Project
 
-**📊 Live dashboard (Power BI):** [Open the dashboard](https://app.powerbi.com/links/HODhMQRuIf?ctid=9bb21ae8-c4e7-49a1-abc9-19a15536a469&pbi_source=linkShare)
+**📊 Live dashboard (Power BI):** [Open the dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzRjYzdkODctYTM1OC00YWI5LWJjZGEtMjY4MmMyNjQ0OTE2IiwidCI6IjliYjIxYWU4LWM0ZTctNDlhMS1hYmM5LTE5YTE1NTM2YTQ2OSIsImMiOjl9)
 
 **Guiding question:** Where in the food supply chain is food lost, and which losses cost the planet the most in CO₂, water and land?
 
